@@ -1,0 +1,14 @@
+README.md
+  h_2bcd98c360af81 38-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6b98d36315b11b06236852e64f7d9ec27a45e8ed",
+  "prompts": {},
+  "humans": {
+    "h_2bcd98c360af81": {
+      "author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
