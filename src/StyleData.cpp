@@ -42,6 +42,12 @@ inline bool ParseObjectFlags(cxx::json_document_node node, const std::string& at
                 continue;
             }
 
+            if (flag_string == "vehiclehit")
+            {
+                flags = (flags | GameObjectFlags_VehicleHit);
+                continue;
+            }
+
             debug_assert(false);
         }
         return true;
@@ -1125,6 +1131,9 @@ bool StyleData::InitGameObjects()
         }
 
         int startSpriteIndex = GetSpriteIndex(eSpriteType_Object, objectRaw.mBaseSprite);
+        currObject.mBaseSprite = startSpriteIndex;
+        currObject.mWeight = objectRaw.mWeight;
+        currObject.mStatus = objectRaw.mStatus;
 
         // as cds says, 
         // Animated objects are a special case. They cannot be involved in collisions and are there for graphical
@@ -1134,9 +1143,10 @@ bool StyleData::InitGameObjects()
         //      * depth - stores a life descriptor ( 0 for infinite, non-zero n for n animation cycles )
         if (objectRaw.mStatus == 5)
         {
+            // zero speed shows next frame each tick
             if (objectRaw.mHeight == 0)
             {
-                objectRaw.mHeight = frameCount;
+                objectRaw.mHeight = 1;
             }
             debug_assert(objectRaw.mHeight > 0);
             currObject.mAnimationData.mFrameRate = GTA_TICKS_PER_SECOND / objectRaw.mHeight;

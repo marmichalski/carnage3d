@@ -158,6 +158,8 @@ public:
     // Ai driver moves car, car does not steer or get tyre forces
     bool IsDrivenByAi() const;
 
+    void UpdateHits();
+
 private:
     // override SpriteAnimListener
     bool OnAnimFrameAction(SpriteAnimation* animation, int frameIndex, eSpriteAnimAction actionID) override;
@@ -205,6 +207,8 @@ private:
 
     // Get speed before last simulation step, pixels per tick
     int GetHitSpeedPixels() const;
+    void HandleObstacleHit(Obstacle* obstacle);
+    void StartHitSound(SfxSampleIndex sfxIndex);
 
     // Break car part that is near the point
     // @param worldPoint: Position, meters
@@ -274,6 +278,8 @@ private:
     float mFallDamagePixels = 0.0f; // fall pixels not counted as damage yet
     float mFallPrevHeight = 0.0f;
     bool mMapContact = false; // touched map in last simulation step
+    bool mObstacleCollision = false; // touched solid object or car on last game tick
+    bool mSolidObstacleHit = false; // moved into solid object since last game tick
     bool mPrevMapContact = false;
     glm::vec2 mStepStartVelocity; // velocity before last simulation step, meters per second
 

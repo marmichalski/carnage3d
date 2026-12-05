@@ -22,6 +22,8 @@
 
 #define SPRITE_ZERO_ANGLE 90.0f // all sprites in game are rotated at 90 degrees
 #define MAP_SPRITE_SCALE (METERS_PER_MAP_UNIT / PIXELS_PER_MAP_UNIT)
+#define FIXED_ONE 65536 // fixed point positions and sines keep fractions, 65536 is 1
+#define FIXED_TWO_PI 6.283185308 // rounded, sine and tan tables depend on it
 #define HUD_SPRITE_SCALE 1.0f
 #define CAR_WHEEL_SIZE_W_PX 6
 #define CAR_WHEEL_SIZE_H_PX 12
@@ -210,6 +212,7 @@ enum GameObjectFlags: unsigned int
     GameObjectFlags_Mission = BIT(3), // was spawned for mission
     GameObjectFlags_Startup = BIT(4), // was spawned on game start
     GameObjectFlags_Translucent = BIT(5), // sprite is half see-through
+    GameObjectFlags_VehicleHit = BIT(6), // vehicles hit object
 };
 
 decl_enum_as_flags(GameObjectFlags);
@@ -217,13 +220,23 @@ decl_enum_as_flags(GameObjectFlags);
 // game object type indices, mapped to gta1 values
 enum
 {
-    GameObjectType_Null = 0,
+    GameObjectType_Null = -1,
+    GameObjectType_Tire1 = 0,
+    GameObjectType_Tire2 = 1,
+    GameObjectType_BinLid = 2,
+    GameObjectType_Bin = 3,
+    GameObjectType_Cone = 4,
+    GameObjectType_Flowers = 5,
+    GameObjectType_Barrier = 6,
+    GameObjectType_Gravestone1 = 7,
+    GameObjectType_Bench = 8,
     GameObjectType_TyreSmoke = 10,
     GameObjectType_SkidMark = 11,
     GameObjectType_BloodSkidMark = 12,
     GameObjectType_Blood = 15,
     GameObjectType_DirtSkidMark = 17,
     GameObjectType_Fire1 = 18,
+    GameObjectType_Barrier3 = 24,
     GameObjectType_Tree1 = 26,
     GameObjectType_Tree2 = 27,
     GameObjectType_Tree3 = 28,
@@ -232,6 +245,9 @@ enum
     GameObjectType_Splash = 54,
     GameObjectType_FirstBlood = 63,
     GameObjectType_Body = 64,
+    GameObjectType_Barrel2 = 69,
+    GameObjectType_Rubbish = 89,
+    GameObjectType_RubbishExploding = 93,
     // todo...
     GameObjectType_MissileProjectile = 31,
     GameObjectType_TankGun = 33,
@@ -261,6 +277,10 @@ struct GameObjectInfo
     float mWidth = 0.0f;
     float mHeight = 0.0f;
     float mDepth = 0.0f;
+
+    int mWeight = 0; // 3 is solid
+    int mStatus = 0; // 3 is invisible
+    int mBaseSprite = 0; // first sprite of object frames
 
     int mLifeDuration = 0; // 0 for infinite, non-zero n for n animation cycles
 

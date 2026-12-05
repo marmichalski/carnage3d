@@ -35,6 +35,14 @@ void AudioManager::Deinit()
     StopAllSounds();
 
     ReleaseActiveEmitters();
+    for (SfxEmitter*& emitter: mPositionalEmitters)
+    {
+        if (emitter)
+        {
+            DestroyEmitter(emitter);
+            emitter = nullptr;
+        }
+    }
     ReleaseLevelSounds();
 
     ShutdownAudioResources();
@@ -340,6 +348,48 @@ bool AudioManager::StartSound(eSfxSampleType sfxType, SfxSampleIndex sfxIndex, S
         DestroyEmitter(autoreleaseEmitter);
     }
     return false;
+}
+
+bool AudioManager::StartPositionalSound(eSfxSampleType sfxType, SfxSampleIndex sfxIndex, SfxFlags sfxFlags, const glm::vec3& emitterPosition)
+{
+    SfxSample* audioSample = GetSound(sfxType, sfxIndex);
+    if (audioSample == nullptr)
+        return false;
+
+    glm::vec3 listenerPosition = gAudioDevice.GetNearestListenerPosition(emitterPosition);
+    float distance = std::fabs(emitterPosition.x - listenerPosition.x) + std::fabs(emitterPosition.z - listenerPosition.z);
+
+    // free or farthest sound channel
+    int ichannel = 0;
+    bool isFree = false;
+    for (int icurr = 0; icurr < MaxPositionalSounds; ++icurr)
+    {
+        if ((mPositionalEmitters[icurr] == nullptr) || !mPositionalEmitters[icurr]->IsPlaying(0))
+        {
+            ichannel = icurr;
+            isFree = true;
+            break;
+        }
+        if (mPositionalDistances[icurr] > mPositionalDistances[ichannel])
+        {
+            ichannel = icurr;
+        }
+    }
+
+    if (!isFree && (distance > mPositionalDistances[ichannel]))
+        return false;
+
+    SfxEmitter*& emitter = mPositionalEmitters[ichannel];
+    if (emitter == nullptr)
+    {
+        emitter = CreateEmitter(nullptr, emitterPosition);
+    }
+    else
+    {
+        emitter->UpdateEmitterParams(emitterPosition);
+    }
+    mPositionalDistances[ichannel] = distance;
+    return emitter->StartSound(0, audioSample, sfxFlags);
 }
 
 float AudioManager::NextRandomPitch()
