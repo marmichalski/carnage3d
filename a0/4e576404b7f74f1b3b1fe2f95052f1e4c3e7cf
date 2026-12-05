@@ -1,0 +1,66 @@
+src/AiTrafficDriver.cpp
+  s_4bd6eb5adcb6c9::t_b59ab8f24b45b6 82,87-88,143,258,285-286,319,355,406,521,544-545,557,582,597
+src/Decoration.cpp
+  s_4bd6eb5adcb6c9::t_573e34c2a2c5f6 67-73
+src/GameObjectsManager.cpp
+  s_4bd6eb5adcb6c9::t_eec73522a4c606 9-10,37,52-59,456-478
+src/SfxDefs.h
+  s_4bd6eb5adcb6c9::t_26184e206aa22e 55-56
+src/Convert.h
+  s_4bd6eb5adcb6c9::t_402171392fb84d 60-71,141-163
+src/Vehicle.h
+  s_4bd6eb5adcb6c9::t_02478f85dd1f49 161-162,210-211,281-282
+src/AudioDevice.cpp
+  s_4bd6eb5adcb6c9::t_857cad5a20e1b0 216,222-223,231-239
+src/GameCheatsWindow.h
+  s_4bd6eb5adcb6c9::t_efe701932c6112 11
+src/GameObject.h
+  s_4bd6eb5adcb6c9::t_8a8c3eab4d00a4 125
+src/StyleData.h
+  s_4bd6eb5adcb6c9::t_f557e2b29d84f9 148
+src/AudioManager.cpp
+  s_4bd6eb5adcb6c9::t_d7e0b9837e0306 38-45,353-394
+src/GameDefs.h
+  s_4bd6eb5adcb6c9::t_97afdb7a374c3f 25-26,215,220,223-233,237-238,240,243-246,250,252,255-257,260-266,270-283,286-309,313-327,343-346
+src/Vehicle.cpp
+  s_4bd6eb5adcb6c9::t_1d2c0a683c1933 35,1054-1059,1956-2083
+src/PhysicsManager.cpp
+  s_4bd6eb5adcb6c9::t_554badd8ac440d 208,477-481,832-857
+src/PhysicsManager.h
+  s_4bd6eb5adcb6c9::t_6b1e8f804dee40 40-42
+src/Obstacle.h
+  s_4bd6eb5adcb6c9::t_8d53e72b1d77b7 16-35,40-49
+src/AudioDevice.h
+  s_4bd6eb5adcb6c9::t_c0cf1c440b4669 33-35
+src/Decoration.h
+  s_4bd6eb5adcb6c9::t_8a14456a418805 24-26
+src/Obstacle.cpp
+  s_4bd6eb5adcb6c9::t_6135af6b6e3984 5-92,129-461
+src/StyleData.cpp
+  s_4bd6eb5adcb6c9::t_13cad8315bd7b1 45-50,1127,1133-1135
+  s_4bd6eb5adcb6c9::t_0c7f4923711673 1143
+src/GameCheatsWindow.cpp
+  s_4bd6eb5adcb6c9::t_601f50d68df14f 24,204
+src/AudioManager.h
+  s_4bd6eb5adcb6c9::t_c71e582b035654 28-32,77,107-110
+gamedata/entities/gta_objects.json
+  s_4bd6eb5adcb6c9::t_b79416d103b845 6-7,13-14,20-21,27-28,34-35,41-42,48-49,55-56,62-63,69-70,164-165,178-179,185-186,192-193,268-270,450-453,459-460,551-552,570-571,583-584
+src/GameObjectsManager.h
+  s_4bd6eb5adcb6c9::t_f82a0dbfbc157f 77-78,83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a04e576404b7f74f1b3b1fe2f95052f1e4c3e7cf",
+  "prompts": {},
+  "sessions": {
+    "s_4bd6eb5adcb6c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4290ea3-82fb-4086-bef8-74ffabdbee43",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
