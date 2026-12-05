@@ -1,0 +1,19 @@
+src/StyleData.cpp
+  s_4bd6eb5adcb6c9::t_af2827c05e4ca9 1137-1139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "297c95aea8efb14fef43a1e0bd704f74af4258c1",
+  "prompts": {},
+  "sessions": {
+    "s_4bd6eb5adcb6c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4290ea3-82fb-4086-bef8-74ffabdbee43",
+        "model": "unknown"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
