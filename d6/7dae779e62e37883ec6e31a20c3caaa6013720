@@ -1,0 +1,39 @@
+src/GameParams.cpp
+  s_4bd6eb5adcb6c9::t_070e76f158a2db 57
+src/AiTrafficDriver.cpp
+  s_4bd6eb5adcb6c9::t_cefa1e868da55d 470
+src/Vehicle.cpp
+  s_4bd6eb5adcb6c9::t_f5fad9965af96a 38-40,772,876-888
+src/Obstacle.cpp
+  s_4bd6eb5adcb6c9::t_ed723e4423ea4d 498-508
+src/Obstacle.h
+  s_4bd6eb5adcb6c9::t_457170c9dcb1b2 29-30
+src/GameObjectsManager.cpp
+  s_4bd6eb5adcb6c9::t_e270d07487fbe4 14-15,40,51,188,190,200-207,484-492
+src/Explosion.cpp
+  s_4bd6eb5adcb6c9::t_1eacc4da3e3156 11-12,18-30,32,58-59,73-74,84-86,107,109,111,114-116,119-120,123-124,126,128,132,136,138,140-142,144-145,148-151,153-156,158-159,161-165,168-170,172-177
+src/Convert.h
+  s_4bd6eb5adcb6c9::t_1c85c104fa6a14 75-141
+src/Explosion.h
+  s_4bd6eb5adcb6c9::t_8733851b470a59 16,24-25,28-30,34-35
+src/Projectile.cpp
+  s_4bd6eb5adcb6c9::t_856b7b58243970 181,249
+src/GameObjectsManager.h
+  s_4bd6eb5adcb6c9::t_5d506690cb8961 54-57,83-89,94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d67dae779e62e37883ec6e31a20c3caaa6013720",
+  "prompts": {},
+  "sessions": {
+    "s_4bd6eb5adcb6c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4290ea3-82fb-4086-bef8-74ffabdbee43",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
