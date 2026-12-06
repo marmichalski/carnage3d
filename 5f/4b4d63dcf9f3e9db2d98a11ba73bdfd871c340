@@ -1,0 +1,23 @@
+src/GameObjectsManager.cpp
+  s_4bd6eb5adcb6c9::t_9cc9a2539aade1 456,458,460
+src/Vehicle.h
+  s_4bd6eb5adcb6c9::t_2fe15175cbd2a6 212-214,289
+src/Vehicle.cpp
+  s_4bd6eb5adcb6c9::t_59baa035abdffc 36-37,1056-1058,1060-1076,1089,1611-1616,1999-2001,2015,2017,2024-2026
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5f4b4d63dcf9f3e9db2d98a11ba73bdfd871c340",
+  "prompts": {},
+  "sessions": {
+    "s_4bd6eb5adcb6c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4290ea3-82fb-4086-bef8-74ffabdbee43",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
