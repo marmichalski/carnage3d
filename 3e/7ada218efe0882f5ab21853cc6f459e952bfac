@@ -1,0 +1,25 @@
+src/AiTrafficDriver.cpp
+  s_4bd6eb5adcb6c9::t_e51454237267a4 43,369,406,409-411,413,415,419,534,547,549
+src/AiTrafficDriver.h
+  s_4bd6eb5adcb6c9::t_a34aa29be87f65 34
+src/TrafficLights.cpp
+  s_4bd6eb5adcb6c9::t_c1d61caf480165 10-19,306,313-316,340,357,359,362,366,378,412,416-419
+src/TrafficLights.h
+  s_4bd6eb5adcb6c9::t_3794b8fdb4622e 13-22,59-65,117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3e7ada218efe0882f5ab21853cc6f459e952bfac",
+  "prompts": {},
+  "sessions": {
+    "s_4bd6eb5adcb6c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4290ea3-82fb-4086-bef8-74ffabdbee43",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
