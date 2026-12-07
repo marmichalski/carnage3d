@@ -1,0 +1,46 @@
+src/CMakeLists.txt
+  s_4bd6eb5adcb6c9::t_b689e8dfec4ef4 79
+src/Carnage3D.vcxproj
+  s_4bd6eb5adcb6c9::t_d1420f2654750c 250,358
+src/Carnage3D.vcxproj.filters
+  s_4bd6eb5adcb6c9::t_cd9579e0e57e42 347-349,667-669
+src/CarnageGame.cpp
+  s_4bd6eb5adcb6c9::t_af2b156546898e 12,425,441
+src/Decoration.cpp
+  s_4bd6eb5adcb6c9::t_da89e772ff7f5a 67-72
+src/Decoration.h
+  s_4bd6eb5adcb6c9::t_857f9122304385 24-26
+src/GameplayGamestate.cpp
+  s_4bd6eb5adcb6c9::t_5cdf7ca05fd34a 12,36
+src/TrafficLights.cpp
+  s_4bd6eb5adcb6c9::t_02b6b8b09cab2b 1-9,20-21,27-28,30-32,34,37-77,79-80,82-86,88-110,112,114,116,117-119,121-123,125-133,135-146,149,153,156,158-162,163,166,168-177,180-181,185-186,189-190,194-195,199,201,202-203,206-207,210-224,226,228,233-235,237,241-242,244,246-249,251-256,259,260,263,271,273-274,276,279,281,283,285-286,288,290,292-293,295,296,298-305,307-312,317-321,322-325,327-328,330-335,341,347-350,351-356,358,360-361,390,392-411,413-415,420-422
+  s_4bd6eb5adcb6c9::t_b28cd94c648764 367-377,379-381
+  s_4bd6eb5adcb6c9::t_c1d61caf480165 10-19,306,313-316,340,357,359,362,366,378,412,416-419
+src/TrafficLights.h
+  s_4bd6eb5adcb6c9::t_7e66b5b816013f 1-4,5-12,24,26-33,35-49,51-58,66-73,88-91,92-94,96,97-99,101-103,111,113-116,118-130
+  s_4bd6eb5adcb6c9::t_2b3c6b2feccff3 23
+  s_4bd6eb5adcb6c9::t_3794b8fdb4622e 13-22,59-65,117
+src/AiTrafficDriver.cpp
+  s_4bd6eb5adcb6c9::t_cb115182304e3e 10,42,44-45,219-220,368,370-374,407-408,412,414,416-418,420-432,440-454,517-531,532-533,535-543,545-546,548,550-560
+  s_4bd6eb5adcb6c9::t_956c5940d2f754 544
+  s_4bd6eb5adcb6c9::t_e51454237267a4 43,369,406,409-411,413,415,419,534,547,549
+src/AiTrafficDriver.h
+  s_4bd6eb5adcb6c9::t_61913e0b5c83e7 32,44-49,62-67,84-85
+  s_4bd6eb5adcb6c9::t_a34aa29be87f65 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "15e3dd127d4b4a60648f9df345f923b37091bdc6",
+  "prompts": {},
+  "sessions": {
+    "s_4bd6eb5adcb6c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4290ea3-82fb-4086-bef8-74ffabdbee43",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
