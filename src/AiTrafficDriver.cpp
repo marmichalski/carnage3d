@@ -8,6 +8,7 @@
 #include "Pedestrian.h"
 #include "GameObjectHelpers.h"
 #include "TrafficLights.h"
+#include "TrafficManager.h"
 
 //////////////////////////// HERE BE DRAGONS ////////////////////////////
 
@@ -291,6 +292,9 @@ void AiTrafficDriver::UpdateTick(Vehicle* car)
 {
     mPrevPosition = mPosition;
     mPrevHeading = mHeading;
+
+    if (!gTrafficManager.IsTrafficCarActive(car))
+        return;
 
     ChooseTurn(car);
     UpdateSpeed(car, CheckRoadAhead(car));

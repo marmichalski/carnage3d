@@ -490,6 +490,11 @@ int TrafficManager::CountTrafficCars() const
     return counter;
 }
 
+bool TrafficManager::IsTrafficCarActive(const Vehicle* car) const
+{
+    return IsWithinPlayerView(car->mTransform.GetPosition2(), true);
+}
+
 int TrafficManager::GetCarsToGenerateCount(GameCamera& view) const
 {
     int carsCounter = 0;

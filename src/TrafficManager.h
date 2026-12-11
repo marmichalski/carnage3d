@@ -20,6 +20,9 @@ public:
     int CountTrafficPedestrians() const;
     int CountTrafficCars() const;
 
+    // traffic car far from all player views does not move
+    bool IsTrafficCarActive(const Vehicle* car) const;
+
 private:
     // traffic pedestrians generation
     void GeneratePeds();
