@@ -1,0 +1,31 @@
+src/AiCharacterController.cpp
+  s_70b0645b6ad244::t_94b2f40f6ba02d 257-262
+src/TrafficManager.h
+  s_70b0645b6ad244::t_8774ea3c2985f6 35,58
+src/TrafficManager.cpp
+  s_70b0645b6ad244::t_5cde81eaad8a20 21-73,100,128-134,337,339-340,343-347,349,351,354-362,365,566-568,576-578,580-581,583
+src/AiCharacterController.h
+  s_70b0645b6ad244::t_06058c4f78504c 56-57
+src/GameParams.h
+  s_70b0645b6ad244::t_7332a8e3a674fd 43-44,53-54,61
+src/Pedestrian.h
+  s_70b0645b6ad244::t_6480be0d2f379e 33-34
+src/GameParams.cpp
+  s_70b0645b6ad244::t_879d1ef9a61892 42-43,51-52,58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "02b147f2d036c493b132da4265dfff0dc0f5c123",
+  "prompts": {},
+  "sessions": {
+    "s_70b0645b6ad244": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d6ba55ea-4793-436b-89a9-6a2ba7b4f334",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
