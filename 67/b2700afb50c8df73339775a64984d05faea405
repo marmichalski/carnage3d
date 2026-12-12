@@ -1,0 +1,21 @@
+src/AiTrafficDriver.cpp
+  s_4bd6eb5adcb6c9::t_c556f21d7ceb50 11,296-298
+src/TrafficManager.h
+  s_4bd6eb5adcb6c9::t_3ff4ecb4b76bc6 23-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "67b2700afb50c8df73339775a64984d05faea405",
+  "prompts": {},
+  "sessions": {
+    "s_4bd6eb5adcb6c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4290ea3-82fb-4086-bef8-74ffabdbee43",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
