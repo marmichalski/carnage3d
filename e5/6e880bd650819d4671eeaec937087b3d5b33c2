@@ -1,0 +1,27 @@
+docs/cities.md
+  s_4bd6eb5adcb6c9::t_a4ff8662b7df63 18,36,41-51
+gamedata/entities/cities.json
+  s_4bd6eb5adcb6c9::t_ee119488b993a2 10,58-59,103-104,148-149
+src/CarnageGame.cpp
+  s_4bd6eb5adcb6c9::t_74812770badf07 364-408,456-474,477,479,486,505-511,513,811-824,930-932
+src/CarnageGame.h
+  s_4bd6eb5adcb6c9::t_b02f5bfb552998 66
+src/GameDefs.h
+  s_4bd6eb5adcb6c9::t_ae3bce2f2d07f6 973-979,985
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e56e880bd650819d4671eeaec937087b3d5b33c2",
+  "prompts": {},
+  "sessions": {
+    "s_4bd6eb5adcb6c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4290ea3-82fb-4086-bef8-74ffabdbee43",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
