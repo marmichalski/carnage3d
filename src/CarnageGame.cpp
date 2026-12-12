@@ -72,6 +72,7 @@ bool CarnageGame::Initialize()
 
     gGameCheatsWindow.mWindowShown = true; // show by default
 
+    const bool skipFrontend = !gCvarMapname.mValue.empty();
     if (gCvarMapname.mValue.empty())
     {
         // try load first found map
@@ -108,8 +109,8 @@ bool CarnageGame::Initialize()
     mGameplayGamestate.OnGameInitialize();
 
     // todo: add frontend implementation for london 69/61
-    if ((gCvarGameVersion.mValue == eGtaGameVersion_Full) ||
-        (gCvarGameVersion.mValue == eGtaGameVersion_Demo))
+    if (!skipFrontend && ((gCvarGameVersion.mValue == eGtaGameVersion_Full) ||
+        (gCvarGameVersion.mValue == eGtaGameVersion_Demo)))
     {
         ChangeGamestate(&mFrontendGamestate);
         return true;
