@@ -1,0 +1,21 @@
+README.md
+  s_4bd6eb5adcb6c9::t_17720b2154c1ab 102
+docs/weapons.md
+  s_4bd6eb5adcb6c9::t_1b727b27b1d3a5 1-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "005f25f97ab2af3b150dbc211ecd29048bbfe07a",
+  "prompts": {},
+  "sessions": {
+    "s_4bd6eb5adcb6c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4290ea3-82fb-4086-bef8-74ffabdbee43",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
