@@ -1,0 +1,19 @@
+src/GraphicsDevice.cpp
+  s_52d3477c43f868::t_86a463ace5b7c8 174-177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4270cf3757e44480591800f735b503f3cb00caf7",
+  "prompts": {},
+  "sessions": {
+    "s_52d3477c43f868": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28e07-3080-7350-a896-120e83709c4d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
