@@ -1,0 +1,27 @@
+src/CarnageGame.cpp
+  s_6ab603789ae912::t_3d54a6fc136bd0 914-918
+src/FrontendUi.cpp
+  s_6ab603789ae912::t_8f7334b154e373 677-692,699,821-826
+src/FrontendUi.h
+  s_6ab603789ae912::t_6fcdbe818c64fa 175,177-179,202
+src/MainMenuGamestate.cpp
+  s_6ab603789ae912::t_aeebb334eb93b6 80-85,90
+src/MainMenuGamestate.h
+  s_6ab603789ae912::t_2fbf4200173281 33-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7495dfaa0569318536c3b655075b7afff326820b",
+  "prompts": {},
+  "sessions": {
+    "s_6ab603789ae912": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28e24-e631-7463-9818-35acb1ce5c14",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
