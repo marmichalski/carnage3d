@@ -1,0 +1,23 @@
+Makefile
+  s_6ab603789ae912::t_3912802d6683ad 43
+gamedata/entities/cities.json
+  s_6ab603789ae912::t_fd07c0613f450b 47-90
+src/CarnageGame.cpp
+  s_6ab603789ae912::t_7a9f82a3253f39 68-69,736-738,819
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0349e2a2d78658bfcaed321392a8dacdd850519e",
+  "prompts": {},
+  "sessions": {
+    "s_6ab603789ae912": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28e24-e631-7463-9818-35acb1ce5c14",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
