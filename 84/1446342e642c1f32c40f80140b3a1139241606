@@ -1,0 +1,19 @@
+Makefile
+  s_6ab603789ae912::t_301c79186d2754 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "841446342e642c1f32c40f80140b3a1139241606",
+  "prompts": {},
+  "sessions": {
+    "s_6ab603789ae912": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28e24-e631-7463-9818-35acb1ce5c14",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
