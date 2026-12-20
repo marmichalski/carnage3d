@@ -1,0 +1,47 @@
+src/AiCharacterController.cpp
+  s_4bd6eb5adcb6c9::t_5c1c362cfdde7f 11,118-125,289-290,292-297,299-304,338-339
+src/AiCharacterController.h
+  s_4bd6eb5adcb6c9::t_468f897247cfe1 6,99-100
+src/AiPedestrianWalk.cpp
+  s_4bd6eb5adcb6c9::t_a0ed3c52bbd6d2 1-878
+src/AiPedestrianWalk.h
+  s_4bd6eb5adcb6c9::t_3e46ed756136e3 1-68
+src/AiTrafficDriver.cpp
+  s_4bd6eb5adcb6c9::t_bef8e6bdf4852f 80,82-84,668,685,689,775
+src/CMakeLists.txt
+  s_4bd6eb5adcb6c9::t_6023bf81c93e94 6
+src/Carnage3D.vcxproj
+  s_4bd6eb5adcb6c9::t_8eb1879151a496 164,303
+src/Carnage3D.vcxproj.filters
+  s_4bd6eb5adcb6c9::t_6cce18f8ab028d 374-376,700-702
+src/Convert.h
+  s_4bd6eb5adcb6c9::t_150856579c1685 63-70
+src/GameDefs.h
+  s_4bd6eb5adcb6c9::t_f4fe7a846d8134 30-34,1044-1047
+src/Pedestrian.cpp
+  s_4bd6eb5adcb6c9::t_241e328367d78c 287,307-311,317,342-344,893-913
+src/Pedestrian.h
+  s_4bd6eb5adcb6c9::t_425d3cb7692066 155-157
+src/PedestrianStates.cpp
+  s_4bd6eb5adcb6c9::t_e27f5323afefac 213
+src/PhysicsManager.cpp
+  s_4bd6eb5adcb6c9::t_b397fc931d9aa8 96-151,900-918,982
+src/PhysicsManager.h
+  s_4bd6eb5adcb6c9::t_a4eee8a65384c2 43-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "071d1cc124b62fbe80bb0d63cdd6644db5030542",
+  "prompts": {},
+  "sessions": {
+    "s_4bd6eb5adcb6c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4290ea3-82fb-4086-bef8-74ffabdbee43",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
