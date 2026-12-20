@@ -1,0 +1,29 @@
+src/GameMapManager.cpp
+  s_5f6db2204be417::t_137c5c8f6ee50d 267-276
+src/Vehicle.h
+  s_5f6db2204be417::t_72d8c09a2e9b0c 246-251
+src/PhysicsManager.h
+  s_5f6db2204be417::t_e849a0bf1edb5c 68-71
+src/GameMapManager.h
+  s_5f6db2204be417::t_e295b8c75516de 59-62
+src/Vehicle.cpp
+  s_5f6db2204be417::t_ea761dca8df830 21,43-44,1154-1201,2111,2504
+src/GameObject.cpp
+  s_5f6db2204be417::t_d0164900bac6ab 163-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6b5a1cfe94dbf3fd65f788a6119cd06b3975780f",
+  "prompts": {},
+  "sessions": {
+    "s_5f6db2204be417": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "affc61ee-fab2-42a7-8380-73deb3b32ffe",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
