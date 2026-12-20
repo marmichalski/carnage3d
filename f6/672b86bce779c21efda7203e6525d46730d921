@@ -1,0 +1,64 @@
+src/Vehicle.cpp
+  s_4bd6eb5adcb6c9::t_269ed3b79cd430 1690-1691,1693,1695-1696,1702,1707
+  s_5f6db2204be417::t_f6cb7d5d2bab8d 36-44,230,232,244,259,290-293,328-332,342-353,1535-1586,1601,1629-1689,1692,1694,1699,1701,1705
+  s_4bd6eb5adcb6c9::t_9b6f5476f293b0 1727
+  s_00675958a91ba6::t_4fe236597fef71 1697-1698,1700,1703-1704,1706,1713,1738,1956,2191,2415-2419
+src/Vehicle.h
+  s_5f6db2204be417::t_6bc3ee0291e26d 72-75,143-145,207-212,220
+  s_00675958a91ba6::t_945ab94913d596 310,333,335
+src/Pedestrian.cpp
+  s_b0999b82dc3513::t_865c7dc99f71d0 256-261
+  s_00675958a91ba6::t_25a1eeef1fb425 458
+src/GameObject.cpp
+  s_b0999b82dc3513::t_326911d1369ef3 162-165
+src/Decoration.cpp
+  s_00675958a91ba6::t_1190084a031500 80-91
+src/Decoration.h
+  s_00675958a91ba6::t_c3a3fffbed5bc7 30-32
+src/GameParams.cpp
+  s_00675958a91ba6::t_73cd10f0537915 73-74
+src/GameParams.h
+  s_00675958a91ba6::t_fdcf52cd90edce 78-79
+src/PhysicsManager.cpp
+  s_00675958a91ba6::t_59a20fd0ecec74 529-535,684-685,861
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f6672b86bce779c21efda7203e6525d46730d921",
+  "prompts": {},
+  "sessions": {
+    "s_00675958a91ba6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8effcbe3-9a8d-4099-9ca8-85d158342743",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    },
+    "s_4bd6eb5adcb6c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4290ea3-82fb-4086-bef8-74ffabdbee43",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    },
+    "s_5f6db2204be417": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "affc61ee-fab2-42a7-8380-73deb3b32ffe",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    },
+    "s_b0999b82dc3513": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a293f8-ac8d-7742-8de1-5c2f91da1574",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
