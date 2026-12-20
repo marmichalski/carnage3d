@@ -1,0 +1,19 @@
+src/GameDefs.h
+  s_5f6db2204be417::t_ddcc486e5e4f18 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "007213be1ea0ef816a9ed0802ef5d6ec98649900",
+  "prompts": {},
+  "sessions": {
+    "s_5f6db2204be417": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "affc61ee-fab2-42a7-8380-73deb3b32ffe",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
