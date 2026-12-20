@@ -1,0 +1,19 @@
+src/PhysicsManager.cpp
+  s_5f6db2204be417::t_4b0e0408a54b5f 52,907
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5eca950bb58a9cfe7964f9395149ded4342d9ba0",
+  "prompts": {},
+  "sessions": {
+    "s_5f6db2204be417": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "affc61ee-fab2-42a7-8380-73deb3b32ffe",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
