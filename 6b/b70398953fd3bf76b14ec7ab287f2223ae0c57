@@ -1,0 +1,21 @@
+src/PhysicsManager.cpp
+  s_5f6db2204be417::t_4b0e0408a54b5f 874
+src/GameMapManager.h
+  s_5f6db2204be417::t_1ced276e6123d9 71,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6bb70398953fd3bf76b14ec7ab287f2223ae0c57",
+  "prompts": {},
+  "sessions": {
+    "s_5f6db2204be417": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "affc61ee-fab2-42a7-8380-73deb3b32ffe",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
