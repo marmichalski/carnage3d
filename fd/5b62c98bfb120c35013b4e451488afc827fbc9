@@ -1,0 +1,25 @@
+src/AiTrafficDriver.cpp
+  s_5f6db2204be417::t_45c4d8202a75d9 427
+src/GameDefs.h
+  s_5f6db2204be417::t_159579c6cecf13 677
+src/StyleData.cpp
+  s_5f6db2204be417::t_7890149f2c8a25 779
+src/Vehicle.cpp
+  s_5f6db2204be417::t_e3986c1d4965d3 187,189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fd5b62c98bfb120c35013b4e451488afc827fbc9",
+  "prompts": {},
+  "sessions": {
+    "s_5f6db2204be417": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "affc61ee-fab2-42a7-8380-73deb3b32ffe",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
