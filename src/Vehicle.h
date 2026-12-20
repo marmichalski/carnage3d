@@ -248,6 +248,20 @@ private:
     void UpdateDamageFromRailways();
     void UpdateMapContactDamage();
     void UpdateFallDamage();
+
+    // Update height of car in air, one simulation step
+    // @param groundHeight: Ground height under car center, meters
+    // @returns true when car lands
+    bool UpdateFallHeight(float groundHeight);
+
+    // Car in air hits side of ledge
+    void BounceFromLedge();
+
+    // Push highest corners off ledge to car center
+    // @param cornerHeights: Ground height under each corner, meters
+    // @param pushForce: Mass * pixels per tick squared
+    void PushOffLedge(const glm::vec2 corners[4], const float cornerHeights[4], float ledgeHeight, int pushForce);
+
     void UpdateOutOfControl();
 
     // Bike falls on side and its driver falls off

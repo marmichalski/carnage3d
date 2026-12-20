@@ -20,6 +20,7 @@
 // original game physics constants
 static const float CarMassScale = 60.0f; // style data mass to kilograms
 static const int BikeSeatDistance = 6; // pixels, behind center of bike
+static const float CarForceScale = CarMassScale * Convert::PixelsPerTickToMetersPerSecond(1.0f) * GTA_TICKS_PER_SECOND; // mass * pixels per tick squared to newtons
 static const float CarRearTyreCoef = 1.5f;
 static const float CoachRearTyreCoef = 3.0f;
 static const float CarHandBrakeLateralCoef = 0.6f;
@@ -53,12 +54,14 @@ static const int TankExplosionDamage = 4;
 static const int TankExplosionMaxDamage = 97; // tank gets explosion damage only below this
 static const float CarPushMaxMass = 20.0f;
 static const float CarPushScale = 1.0f / 42.0f;
-static const float CarHeldSpeedScale = 0.5f; // each game tick
 static const int SirenHornValue = 127;
 static const float PlayerHornGain = 80.0f / 127.0f;
 static const float AiHornGain = 0.4f;
 static const int CarHitShoutMinSpeed = 10; // pixels per tick
 static const int CarHitShoutChance = 49; // percent
+static const float CarBackOffSpeedScale = 0.5f; // each move back to position before tick
+static const int CarLedgePushMaxSpeed = 4; // pixels per tick
+static const float CarLedgeMaxHoldTime = 2.0f; // seconds
 static const int CarEngineSampleRates[] = { 18000, 33000, 41000, 48000, 53000, 58000, 62000, 66000, 69500, 72000, 74000, 76500, 77000 };
 
 // engine and skid sounds get louder with speed
@@ -2132,18 +2135,106 @@ void Vehicle::UpdateOutOfControl()
     }
 }
 
+bool Vehicle::UpdateFallHeight(float groundHeight)
+{
+    float& height = mPhysicsBody->mPositionY;
+    height = std::max(height, groundHeight);
+
+    glm::vec2 corners[4];
+    GetChassisCorners(corners);
+    float cornerHeights[4];
+    for (int icorner = 0; icorner < 4; ++icorner)
+    {
+        cornerHeights[icorner] = gPhysics.GetGroundHeightUnder(corners[icorner], height);
+    }
+    const float ledgeHeight = *std::max_element(cornerHeights, cornerHeights + 4);
+
+    const float stepTime = gPhysics.GetSimulationStepTime();
+    const bool isHovering = (mPhysicsBody->mFallHoverTime > 0.0f);
+    mPhysicsBody->mFallHoverTime -= stepTime;
+
+    // car that cannot slide off ledge falls through it
+    const bool isStuck = (mPhysicsBody->mFallHoverTime < -CarLedgeMaxHoldTime);
+    if (isStuck && ((height - groundHeight) <= gGameParams.mCarFallHoldHeight))
+        return true;
+
+    if (isStuck || ((height - ledgeHeight) > gGameParams.mCarFallHoldHeight))
+    {
+        if (!isHovering)
+        {
+            height = std::max(groundHeight, height - (gGameParams.mCarFallSpeed * stepTime));
+        }
+        else if (HasCornerOnSlope())
+        {
+            height += CarRampRiseSpeed * stepTime;
+        }
+        return false;
+    }
+
+    if ((height - groundHeight) <= gGameParams.mCarFallHoldHeight)
+        return true;
+
+    int speed = GetSpeedPixels();
+    if (((ledgeHeight - height) > gGameParams.mCarFallHoldHeight) && !mMapContact && !mPrevMapContact)
+    {
+        BounceFromLedge();
+        speed = 0;
+    }
+
+    // fast car stays in air until all of it is past edge
+    if ((speed < CarLedgePushMaxSpeed) || IsDrivenByAi())
+    {
+        PushOffLedge(corners, cornerHeights, ledgeHeight, (speed == 0) ? 2 : 1);
+    }
+    return false;
+}
+
+void Vehicle::BounceFromLedge()
+{
+    glm::vec3 position(mTransform.mPosition.x, mPhysicsBody->mPositionY, mTransform.mPosition.z);
+    mPhysicsBody->SetTransform(position, mTransform.mOrientation);
+
+    glm::vec2 velocity = mPhysicsBody->GetLinearVelocity() * CarBackOffSpeedScale;
+    for (int iaxis = 0; iaxis < 2; ++iaxis)
+    {
+        velocity[iaxis] = (std::fabs(velocity[iaxis]) < gGameParams.mCarMinImpactSpeed) ? 0.0f : -velocity[iaxis] * gGameParams.mCarWallRestitution;
+    }
+    mPhysicsBody->SetLinearVelocity(velocity);
+    mMapContact = true;
+}
+
+void Vehicle::PushOffLedge(const glm::vec2 corners[4], const float cornerHeights[4], float ledgeHeight, int pushForce)
+{
+    mIsOutOfControl = true;
+
+    const glm::ivec2 centerBlock = Convert::MetersToMapUnits(mPhysicsBody->GetPosition2());
+    const int layer = (int) std::floor(Convert::MetersToMapUnits(ledgeHeight));
+    for (int icorner = 0; icorner < 4; ++icorner)
+    {
+        if (cornerHeights[icorner] < ledgeHeight)
+            continue;
+
+        const glm::ivec2 block = Convert::MetersToMapUnits(corners[icorner]);
+        const glm::ivec2 toCenter = glm::sign(centerBlock - block);
+        glm::vec2 force(0.0f);
+        if (gGameMap.IsEmptyBlock(block.x + toCenter.x, block.y, layer))
+        {
+            force.x = (float) (toCenter.x * pushForce);
+        }
+        if (gGameMap.IsEmptyBlock(block.x, block.y + toCenter.y, layer))
+        {
+            force.y = (float) (toCenter.y * pushForce);
+        }
+        mPhysicsBody->AddForce(force * CarForceScale, corners[icorner]);
+    }
+}
+
 void Vehicle::UpdateFallDamage()
 {
     if (!IsInAir())
         return;
 
     bool isCornerOnSlope = HasCornerOnSlope();
-
-    // car goes up while it leaves ramp
-    if ((mPhysicsBody->mFallHoverTime > 0.0f) && isCornerOnSlope)
-    {
-        mPhysicsBody->mPositionY += CarRampRiseSpeed * gPhysics.GetSimulationStepTime();
-    }
 
     float fallDistance = mFallPrevHeight - mPhysicsBody->mPositionY;
     mFallPrevHeight = mPhysicsBody->mPositionY;
@@ -2574,7 +2665,7 @@ void Vehicle::UpdateHits()
         {
             mHeldTransform = mTransform;
         }
-        mPhysicsBody->SetLinearVelocity(mPhysicsBody->GetLinearVelocity() * CarHeldSpeedScale);
+        mPhysicsBody->SetLinearVelocity(mPhysicsBody->GetLinearVelocity() * CarBackOffSpeedScale);
     }
     mIsHeld = isHeld;
 
@@ -3010,8 +3101,7 @@ float Vehicle::ApplyTyreForce(eCarTire tireID, float forwardFriction, float late
     float forwardForce = driveForce - forwardFriction * glm::dot(tireVelocity, tireForward);
     float lateralForce = -lateralFriction * glm::dot(tireVelocity, tireLateral);
 
-    float forceScale = CarMassScale * metersPerSecond * GTA_TICKS_PER_SECOND;
-    mPhysicsBody->AddForce((tireForward * forwardForce + tireLateral * lateralForce) * forceScale, tirePosition);
+    mPhysicsBody->AddForce((tireForward * forwardForce + tireLateral * lateralForce) * CarForceScale, tirePosition);
     return lateralForce;
 }
 
