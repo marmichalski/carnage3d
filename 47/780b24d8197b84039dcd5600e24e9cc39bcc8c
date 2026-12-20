@@ -1,0 +1,19 @@
+src/Vehicle.cpp
+  s_b0999b82dc3513::t_8e06607df4286e 34-35,1565
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "47780b24d8197b84039dcd5600e24e9cc39bcc8c",
+  "prompts": {},
+  "sessions": {
+    "s_b0999b82dc3513": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a293f8-ac8d-7742-8de1-5c2f91da1574",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
