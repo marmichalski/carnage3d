@@ -1,0 +1,35 @@
+src/HumanPlayer.cpp
+  s_7da19260839163::t_71cef84efbe2b9 284-317,322-324,326-341,344-346,348-356,358
+src/HUD.cpp
+  s_7da19260839163::t_6210cc2f806d57 13,813-819,828,931,941-947,965-966,973-1018
+src/GameParams.cpp
+  s_7da19260839163::t_7f87418de67829 18-25,93-95
+src/GameParams.h
+  s_7da19260839163::t_1282f56f8b420e 18-25,101-103
+src/GameDefs.h
+  s_7da19260839163::t_e9232073fa11a2 47,127,915-923
+src/HUD.h
+  s_7da19260839163::t_6dc1a6e9f781cf 274-275,283,308-316
+src/HumanPlayer.h
+  s_7da19260839163::t_729bf80b0fab73 46-51,96-97,106-110
+src/Font.h
+  s_7da19260839163::t_829d80f6d8de5d 31,33
+src/Font.cpp
+  s_7da19260839163::t_45eebf2cb6829b 240,251,256-257,262-263,269,295-297
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "368532e6f5c8cc831833d40a6c653ae3a0fac329",
+  "prompts": {},
+  "sessions": {
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
