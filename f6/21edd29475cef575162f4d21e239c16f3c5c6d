@@ -1,0 +1,41 @@
+src/Pedestrian.cpp
+  s_00675958a91ba6::t_64153ec7d78039 433,453
+src/Decoration.cpp
+  s_00675958a91ba6::t_e5dc354e8b5a23 80-101
+src/PhysicsManager.h
+  s_00675958a91ba6::t_7783784d694311 43-47
+src/Decoration.h
+  s_00675958a91ba6::t_b68831e73408b8 30-34
+src/PhysicsManager.cpp
+  s_00675958a91ba6::t_01242b400d309c 529-536,648-649,686-687
+  s_00675958a91ba6::t_3714b8811ead32 863
+src/Vehicle.h
+  s_00675958a91ba6::t_6262b4405f0bc2 139-141,203-210,305,329-330
+  s_00675958a91ba6::t_6867966279c5c8 331
+src/GameParams.h
+  s_00675958a91ba6::t_753cdec825e571 79
+  s_00675958a91ba6::t_c7a8a6a72c6d94 78
+src/GameParams.cpp
+  s_00675958a91ba6::t_d79acf52be8f3a 73-74
+src/GameObject.cpp
+  s_00675958a91ba6::t_89ef49164ccbf6 9,168-169
+src/Vehicle.cpp
+  s_00675958a91ba6::t_4b3e7ff7bac508 221-223,235,250,281-284,324-331,1512-1544,1546-1551,1553-1572,1575-1586,1861,1956-1961,1963,1983,2001,2102,2326-2330
+  s_00675958a91ba6::t_0ab78bd068ff72 1545,1552,1573-1574
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f621edd29475cef575162f4d21e239c16f3c5c6d",
+  "prompts": {},
+  "sessions": {
+    "s_00675958a91ba6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8effcbe3-9a8d-4099-9ca8-85d158342743",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
