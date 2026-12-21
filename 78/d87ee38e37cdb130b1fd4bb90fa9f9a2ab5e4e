@@ -1,0 +1,67 @@
+src/Carnage3D.vcxproj
+  s_7da19260839163::t_4c8f35ed07a16b 213,338-339
+  s_7da19260839163::t_4081fc2c0ebebe 212
+src/FrontendUi.h
+  s_7da19260839163::t_1290a5c61aaecb 57
+src/CarnageGame.cpp
+  s_7da19260839163::t_18868b0d1690b9 442,706-722,801,804-806,853,868,907,947,951-953,955,957,964-966,968,971
+  s_7da19260839163::t_d02f285fd20096 633-640,642
+  s_7da19260839163::t_7499a1edc8e07b 117,392,441,444,518,641,643,967,969-970
+src/FrontendUi.cpp
+  s_7da19260839163::t_2b38999ff879a7 466-469,471,634-635
+src/CarnageGame.h
+  s_7da19260839163::t_a25a65b03f03d5 69
+  s_7da19260839163::t_9ead64d79fbdb6 9,32,67-68,87,94,109
+src/Carnage3D.vcxproj.filters
+  s_7da19260839163::t_2ac3d03156f3a0 375-379,703-708
+  s_7da19260839163::t_d71492b3152b8f 374
+src/MissionFile.cpp
+  s_7da19260839163::t_2b9423d352754c 1-171,174,179
+  s_7da19260839163::t_e48448494f7a12 172-173,175-178,180-272
+src/MissionFile.h
+  s_7da19260839163::t_8d7f7470657607 1-24,28
+  s_7da19260839163::t_52324add767375 25-27,29-110
+gamedata/entities/cities.json
+  s_7da19260839163::t_cdd69bec091d68 10,54,102-103,154-155,206-207
+  s_7da19260839163::t_976de2aed30268 105-110,157-162,209-214
+  s_7da19260839163::t_83c4783b11b8f2 104,156,208
+src/GameDefs.h
+  s_7da19260839163::t_b1fc7b7b85b9dd 999
+  s_7da19260839163::t_fdd68c70e8a6e4 987
+src/CMakeLists.txt
+  s_7da19260839163::t_65d3a02fd66a23 59
+  s_7da19260839163::t_bab65f728b9694 36
+docs/cities.md
+  s_7da19260839163::t_7f7878d60f16c4 37
+  s_7da19260839163::t_9b2136c51aa971 18,36,42,44
+src/GameMission.cpp
+  s_7da19260839163::t_fc7048e032f9de 1-107
+src/GameMission.h
+  s_7da19260839163::t_d00617b732e988 1-20
+src/GameRequests.h
+  s_7da19260839163::t_4be1d4f7a04d65 8
+src/MainMenuGamestate.cpp
+  s_7da19260839163::t_512a5761a26528 86,88
+src/MainMenuGamestate.h
+  s_7da19260839163::t_ec70f91e69cea0 36
+src/Vehicle.h
+  s_7da19260839163::t_6dc2093fcbbc98 24
+src/enums_impl.cpp
+  s_7da19260839163::t_b4f19ad3603bb3 9,662-737
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "78d87ee38e37cdb130b1fd4bb90fa9f9a2ab5e4e",
+  "prompts": {},
+  "sessions": {
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
