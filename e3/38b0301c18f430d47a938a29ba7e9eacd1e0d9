@@ -1,0 +1,38 @@
+src/HUD.h
+  s_7da19260839163::t_db9792a998f2d6 129
+  s_7da19260839163::t_fa089d1f9e04cc 38,130-131,138
+src/GameMission.cpp
+  s_7da19260839163::t_06316ce1599f0e 109,114
+src/Weapon.h
+  s_7da19260839163::t_dd1dd097e15d1f 16,37-39
+src/HUD.cpp
+  s_7da19260839163::t_20c79a15bae346 410,412-416,420,428-435,941
+src/Powerup.h
+  s_7da19260839163::t_d2d63580bf3415 10,18,23
+src/GameCheatsWindow.cpp
+  s_7da19260839163::t_4dbd2d5b5a391c 248,271,276-277
+src/HumanPlayer.h
+  s_7da19260839163::t_d8344245975790 10,56-60,108,120-122
+src/Powerup.cpp
+  s_7da19260839163::t_14239e0eba28f8 101-104,135,137-147,153-156
+src/Weapon.cpp
+  s_7da19260839163::t_9290ce319ba665 16,183-188,214
+src/HumanPlayer.cpp
+  s_7da19260839163::t_8f3de6d9f59800 97-99,364-399,402-404,420-422
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e338b0301c18f430d47a938a29ba7e9eacd1e0d9",
+  "prompts": {},
+  "sessions": {
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "unknown"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
