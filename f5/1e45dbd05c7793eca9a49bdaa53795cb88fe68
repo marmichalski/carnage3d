@@ -1,0 +1,92 @@
+src/MissionFile.h
+  s_7da19260839163::t_54c816066071ea 96-114,123-129,134,137,139
+src/Carnage3D.vcxproj.filters
+  s_7da19260839163::t_080a85dc7a782b 326
+  s_7da19260839163::t_5bb25dd844d50c 327-331,664-669
+src/GameMission.cpp
+  s_7da19260839163::t_58e77fd98e98a4 60-61,85-126
+src/Pedestrian.cpp
+  s_7da19260839163::t_2cb112c7f011ca 222-230
+src/GameObjectsManager.h
+  s_7da19260839163::t_93796b9e5a3202 9
+  s_7da19260839163::t_dd32a92d14568f 10,64-69,111-112
+src/GameDefs.h
+  s_7da19260839163::t_0119f3e209a94b 91
+  s_7da19260839163::t_ad59bda14d9f5c 92,209,364-366,871-883
+src/GameMission.h
+  s_7da19260839163::t_403ee1861c2005 22-23
+src/HUD.cpp
+  s_7da19260839163::t_10d9d75cfb8139 796-798,812,897-902
+src/Powerup.h
+  s_7da19260839163::t_52bda1c1abe363 1-30
+src/MissionFile.cpp
+  s_7da19260839163::t_b48f75437ae0ce 224,226-231,233-236,243,247-272,297-329,335
+src/GameObjectsManager.cpp
+  s_7da19260839163::t_d55feb35f8222e 29,190-215,439-445,447-452
+  s_7da19260839163::t_fb0ee2c8ae4ced 28
+src/Vehicle.h
+  s_7da19260839163::t_17d30216526a84 251
+  s_7da19260839163::t_2b811968349303 252
+src/CMakeLists.txt
+  s_7da19260839163::t_b952642db9f37f 20
+  s_7da19260839163::t_6c675241bda542 71
+src/Vehicle.cpp
+  s_7da19260839163::t_4578da95670c97 2266,2291,2293,2317-2328,2452-2470
+  s_7da19260839163::t_f4ab264668bf51 201
+gamedata/entities/weapons.json
+  s_7da19260839163::t_3433ee53574f1c 54,78
+src/GameObjectHelpers.h
+  s_7da19260839163::t_d699699691b55a 4
+  s_7da19260839163::t_f6a1aaadc965ed 9,17-26,67-76
+src/Carnage3D.vcxproj
+  s_7da19260839163::t_75148cfb091c28 230,351-352
+  s_7da19260839163::t_a6876b918c41fb 229
+src/Weapon.h
+  s_7da19260839163::t_11395c1a5bf4fb 37
+src/GameObject.h
+  s_7da19260839163::t_99f40b67532be3 115
+src/Crate.h
+  s_7da19260839163::t_625f5a138b4285 1-23
+src/Explosion.cpp
+  s_7da19260839163::t_54b54205593b86 60,162-183
+src/Explosion.h
+  s_7da19260839163::t_1c795fa1aa87aa 26
+src/Weapon.cpp
+  s_7da19260839163::t_dd0b09b4b05e8d 64-75,209-213
+src/Crate.cpp
+  s_7da19260839163::t_21aa723507d0b2 1-56
+src/Powerup.cpp
+  s_7da19260839163::t_9c265d3447763d 1-131
+src/HUD.h
+  s_7da19260839163::t_6dc20354ce2265 272,328
+src/enums_impl.cpp
+  s_7da19260839163::t_a7afac064387d3 573
+  s_7da19260839163::t_f4e36161e14dbc 666,674,676-681
+  s_7da19260839163::t_d1f02ae426288a 665,667-673,675
+src/StyleData.cpp
+  s_7da19260839163::t_30e98b2fbcccb7 1157-1160
+src/HumanPlayer.h
+  s_7da19260839163::t_40e25c486d3b0c 49
+src/Obstacle.cpp
+  s_7da19260839163::t_92fca1d385820c 199
+src/PhysicsDefs.h
+  s_7da19260839163::t_0f6972f0962d62 82
+src/SfxDefs.h
+  s_7da19260839163::t_e796dbe0b10131 49-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f51e45dbd05c7793eca9a49bdaa53795cb88fe68",
+  "prompts": {},
+  "sessions": {
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "unknown"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
