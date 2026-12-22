@@ -1,0 +1,23 @@
+src/GameMission.cpp
+  s_7da19260839163::t_3f24b53fb51960 12-25,58-61,91,93,100
+src/GameMission.h
+  s_7da19260839163::t_c973a56137c073 21
+src/MissionFile.h
+  s_7da19260839163::t_b65170929594eb 91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2ea854a2c560e302de94a6bf196375dd3961a4d9",
+  "prompts": {},
+  "sessions": {
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "unknown"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
