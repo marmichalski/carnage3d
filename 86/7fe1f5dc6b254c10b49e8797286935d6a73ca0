@@ -1,0 +1,67 @@
+src/HUD.cpp
+  s_7da19260839163::t_10d9d75cfb8139 796-798,812,897-902
+src/Pedestrian.cpp
+  s_7da19260839163::t_2cb112c7f011ca 222-230
+src/Powerup.cpp
+  s_7da19260839163::t_9c265d3447763d 1-126
+src/HUD.h
+  s_7da19260839163::t_6dc20354ce2265 272,328
+src/Weapon.cpp
+  s_7da19260839163::t_dd0b09b4b05e8d 64-75,209-213
+src/MissionFile.h
+  s_7da19260839163::t_54c816066071ea 96-122,135,138,140
+src/GameObjectsManager.cpp
+  s_7da19260839163::t_d55feb35f8222e 28,189-201,426-431
+src/Powerup.h
+  s_7da19260839163::t_52bda1c1abe363 1-34
+src/GameMission.h
+  s_7da19260839163::t_403ee1861c2005 22-23
+src/MissionFile.cpp
+  s_7da19260839163::t_b48f75437ae0ce 224,226-231,233-236,243,247-272,302
+src/Weapon.h
+  s_7da19260839163::t_11395c1a5bf4fb 37
+gamedata/entities/weapons.json
+  s_7da19260839163::t_3433ee53574f1c 54,78
+src/GameMission.cpp
+  s_7da19260839163::t_58e77fd98e98a4 60-61,85-144
+src/GameObjectsManager.h
+  s_7da19260839163::t_dd32a92d14568f 9,63-65,107
+src/Projectile.cpp
+  s_7da19260839163::t_cafc8c6c8f933d 141-144
+src/Carnage3D.vcxproj.filters
+  s_7da19260839163::t_5bb25dd844d50c 326-328,661-663
+src/Explosion.cpp
+  s_7da19260839163::t_abfdf66b47b2ac 22,33-37,144-145,147-157
+src/StyleData.cpp
+  s_7da19260839163::t_30e98b2fbcccb7 1157-1160
+src/Vehicle.h
+  s_7da19260839163::t_2b811968349303 251
+src/GameObjectHelpers.h
+  s_7da19260839163::t_f6a1aaadc965ed 8,56-65
+src/GameDefs.h
+  s_7da19260839163::t_ad59bda14d9f5c 91,866-874
+src/CMakeLists.txt
+  s_7da19260839163::t_6c675241bda542 70
+src/Vehicle.cpp
+  s_7da19260839163::t_4578da95670c97 2266,2291,2293,2317-2324,2448-2462
+src/enums_impl.cpp
+  s_7da19260839163::t_f4e36161e14dbc 664-676
+src/Carnage3D.vcxproj
+  s_7da19260839163::t_75148cfb091c28 229,350
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "867fe1f5dc6b254c10b49e8797286935d6a73ca0",
+  "prompts": {},
+  "sessions": {
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "unknown"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
