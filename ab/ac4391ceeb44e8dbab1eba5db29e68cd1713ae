@@ -1,0 +1,41 @@
+src/GameParams.h
+  s_7da19260839163::t_38ae8c50f2b651 63
+src/GameParams.cpp
+  s_7da19260839163::t_994fffdb0a2fdb 60
+src/TrafficManager.h
+  s_4bd6eb5adcb6c9::t_65034f8585b1c1 39-40,54
+src/TrafficManager.cpp
+  s_4bd6eb5adcb6c9::t_959d258b0a2570 11,629,640,643-644,648-660,662-669,673,677-678,707-716
+src/AiTrafficDriver.cpp
+  s_4bd6eb5adcb6c9::t_5531f9b49332b7 204,207,210
+src/Pedestrian.cpp
+  s_4bd6eb5adcb6c9::t_774ad2307bf080 927,932
+src/PhysicsManager.cpp
+  s_4bd6eb5adcb6c9::t_95c528dd0f1120 796-816
+src/PhysicsManager.h
+  s_4bd6eb5adcb6c9::t_ebecb7fda774c3 40-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "abac4391ceeb44e8dbab1eba5db29e68cd1713ae",
+  "prompts": {},
+  "sessions": {
+    "s_4bd6eb5adcb6c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4290ea3-82fb-4086-bef8-74ffabdbee43",
+        "model": "unknown"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    },
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
