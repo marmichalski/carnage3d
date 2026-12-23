@@ -1,0 +1,29 @@
+src/GameDefs.h
+  s_7da19260839163::t_8baec250744ef1 962-969
+src/GameParams.cpp
+  s_7da19260839163::t_81b06a3cfc8900 100-105
+src/GameParams.h
+  s_7da19260839163::t_8d3ac5c47c0a16 110-115
+src/HumanPlayer.cpp
+  s_7da19260839163::t_fce93a03f2d2d0 403-443
+src/HumanPlayer.h
+  s_7da19260839163::t_5790dfbcca565d 66
+src/PedestrianStates.cpp
+  s_7da19260839163::t_24596473a1d5f1 530-535
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b169e508dba3f1e75d2b63c326255f5c76c0481e",
+  "prompts": {},
+  "sessions": {
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
