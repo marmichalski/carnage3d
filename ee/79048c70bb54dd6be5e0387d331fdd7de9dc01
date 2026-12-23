@@ -1,0 +1,27 @@
+src/GameDefs.h
+  s_7da19260839163::t_b664493ea3edf9 195-196
+src/HUD.cpp
+  s_7da19260839163::t_492258be0f4875 630,640,646-648,657-674,948
+src/HUD.h
+  s_7da19260839163::t_6554ba0975e376 219,223-224,228
+src/Pedestrian.cpp
+  s_7da19260839163::t_de2928a95c1567 356,652-653
+src/Pedestrian.h
+  s_7da19260839163::t_94aa93cde01a5e 80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ee79048c70bb54dd6be5e0387d331fdd7de9dc01",
+  "prompts": {},
+  "sessions": {
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
