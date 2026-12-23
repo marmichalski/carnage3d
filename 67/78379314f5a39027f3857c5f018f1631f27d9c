@@ -1,0 +1,29 @@
+src/GameDefs.h
+  s_7da19260839163::t_a485e9ad6a5d15 872,884
+src/HUD.cpp
+  s_7da19260839163::t_932d97fe509523 630,638,960
+src/HUD.h
+  s_7da19260839163::t_7d77d4cd91901b 219
+src/HumanPlayer.h
+  s_7da19260839163::t_126ff3a6c23c81 58-60,124
+src/Powerup.cpp
+  s_7da19260839163::t_7beb0794b0d3a4 29,133-138
+src/enums_impl.cpp
+  s_7da19260839163::t_d185a650ab367f 675
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6778379314f5a39027f3857c5f018f1631f27d9c",
+  "prompts": {},
+  "sessions": {
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
