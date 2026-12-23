@@ -1,0 +1,42 @@
+src/Font.cpp
+  s_7da19260839163::t_3d9ead42cfe37c 184,228-263,305
+src/Font.h
+  s_7da19260839163::t_3431889fe840cd 56-59,65
+src/HUD.cpp
+  s_7da19260839163::t_f8c80769e8d74c 910-921
+  s_7da19260839163::t_c6965dffc5c553 366-370,496-528,871,876,898,908,1047
+  s_7da19260839163::t_4f5c73ffc88d1d 1028
+src/HUD.h
+  s_7da19260839163::t_766597f416baa4 99-101,159-176,295-296,319-320,332,368
+src/GameDefs.h
+  s_7da19260839163::t_320c134c616cc8 189
+  s_7da19260839163::t_7c89899a84b204 875,889
+src/GameCheatsWindow.cpp
+  s_7da19260839163::t_2d6e0dfebe758f 249,274-282,286-287
+src/GameMission.cpp
+  s_7da19260839163::t_2eb2a6a121ac71 93,99,114-118
+src/GameMission.h
+  s_7da19260839163::t_4fa1bcefa88d3e 23
+src/Powerup.cpp
+  s_7da19260839163::t_ac517cd2dfb65f 16,31,94-97,146-149
+src/Powerup.h
+  s_7da19260839163::t_b9e4eb24ed2cde 10-11
+src/enums_impl.cpp
+  s_7da19260839163::t_7eddace4da8311 677
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eb11ce0582a012077524d69ab44ee445c32e6288",
+  "prompts": {},
+  "sessions": {
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
