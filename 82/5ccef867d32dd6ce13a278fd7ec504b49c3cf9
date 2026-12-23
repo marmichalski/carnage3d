@@ -1,0 +1,43 @@
+src/GameDefs.h
+  s_7da19260839163::t_62e38bae4d910d 958-961
+src/GameParams.cpp
+  s_7da19260839163::t_ef50bc00436e08 94-101
+src/GameParams.h
+  s_7da19260839163::t_06847ae2ba56f4 104-111
+src/GameplayGamestate.cpp
+  s_7da19260839163::t_91579bdd731874 133,143,168
+src/GameplayGamestate.h
+  s_7da19260839163::t_49d36a385d6db3 26
+src/HumanPlayer.cpp
+  s_7da19260839163::t_ce9265b8baf848 241,304-310,326,330,363-367,380-400
+src/HumanPlayer.h
+  s_7da19260839163::t_1f45a3fcaa4bc6 54-55,65
+src/Pedestrian.cpp
+  s_7da19260839163::t_c93182ad124f55 808-812
+src/Pedestrian.h
+  s_7da19260839163::t_aced725dd73529 130-131
+src/Powerup.cpp
+  s_7da19260839163::t_ec3767939544ad 85-86
+src/TrafficManager.cpp
+  s_7da19260839163::t_25d19db438c20a 760
+src/Vehicle.cpp
+  s_7da19260839163::t_2d0d80bb2d4638 185-193,834,841,847-852,938,950-957,971,989-993,996-997,1005-1009,1014,1077-1080,1189-1196,2413,2415
+src/Vehicle.h
+  s_7da19260839163::t_e3df428179a0e4 31,329,337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "825ccef867d32dd6ce13a278fd7ec504b49c3cf9",
+  "prompts": {},
+  "sessions": {
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "unknown"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
