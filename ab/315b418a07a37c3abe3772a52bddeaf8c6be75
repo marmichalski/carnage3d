@@ -1,0 +1,60 @@
+src/Powerup.cpp
+  s_7da19260839163::t_bb487dda8026b7 32,151-155,166
+src/GameplayGamestate.cpp
+  s_7da19260839163::t_b5e441f6cad63b 33
+src/MissionScript.cpp
+  s_7da19260839163::t_3dab0a07c723bf 1-477
+src/GuiDefs.h
+  s_7da19260839163::t_aa9c1da9017bca 33-40
+src/SfxDefs.h
+  s_7da19260839163::t_24e59ff192ee68 111-112
+src/MissionFile.h
+  s_7da19260839163::t_769b910dbb599e 88-90,96-97,102,104-118,120-134,147,158-160,162-165
+src/GameDefs.h
+  s_7da19260839163::t_17021d985ca1df 41-43,52,194,894
+src/GameMission.h
+  s_7da19260839163::t_e00d7b234d35a3 3,12-14,24,28
+src/GameMission.cpp
+  s_7da19260839163::t_ef61aa799c90f3 33,40,45,71,73,76,78,81,83-86,89,114
+src/MissionFile.cpp
+  s_7da19260839163::t_358d20b41cfd43 297,299,307,309,317,319,327,329,332-333,335
+src/CMakeLists.txt
+  s_7da19260839163::t_15cbbf9ec01cc8 61
+src/MissionScript.h
+  s_7da19260839163::t_ce2f1b567e6c13 1-80
+src/HUD.cpp
+  s_7da19260839163::t_70612a5b0f082e 422,496,499-501,854-859,905,917-929,932,934,937-939,970-975,992-1001,1061-1062
+  s_7da19260839163::t_c821cd722e58e1 1064
+src/HUD.h
+  s_7da19260839163::t_74a1aea30e63ac 316,322-323,336-337,366
+  s_7da19260839163::t_220c9ab4d5395b 163-164,298
+src/enums_impl.cpp
+  s_7da19260839163::t_2315eb8dd51bcf 678,684-695,697-709
+src/HumanPlayer.cpp
+  s_7da19260839163::t_39f36b9a49da41 381,400-408,419-457
+  s_7da19260839163::t_e0ff14467d3b72 11
+src/HumanPlayer.h
+  s_7da19260839163::t_cd0b8746fe110e 10,68-79,144
+src/CarnageGame.cpp
+  s_7da19260839163::t_c8c6fcf0e393e0 499-503
+src/Carnage3D.vcxproj
+  s_7da19260839163::t_adc239f45d2591 214,343
+src/Carnage3D.vcxproj.filters
+  s_7da19260839163::t_e11e2be8a6f299 386-388,724-726
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ab315b418a07a37c3abe3772a52bddeaf8c6be75",
+  "prompts": {},
+  "sessions": {
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
