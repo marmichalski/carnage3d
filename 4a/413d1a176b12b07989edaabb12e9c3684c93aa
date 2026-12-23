@@ -1,0 +1,57 @@
+src/CMakeLists.txt
+  s_7da19260839163::t_15cbbf9ec01cc8 61
+src/CarnageGame.cpp
+  s_7da19260839163::t_c8c6fcf0e393e0 499-503
+src/Font.cpp
+  s_7da19260839163::t_1456a719546b73 184,228-234,237-245,247,253-256,305
+src/Font.h
+  s_7da19260839163::t_55573d1ad98e66 56-59,65
+src/GameDefs.h
+  s_7da19260839163::t_17021d985ca1df 41-43,193,891,893
+src/GameMission.cpp
+  s_7da19260839163::t_ef61aa799c90f3 33,40,45,71,73,76,78,81,83-86,89,114
+src/GameMission.h
+  s_7da19260839163::t_e00d7b234d35a3 3,12-14,24,28
+src/GameplayGamestate.cpp
+  s_7da19260839163::t_b5e441f6cad63b 33,162
+src/GuiDefs.h
+  s_7da19260839163::t_aa9c1da9017bca 33-40
+src/HUD.cpp
+  s_7da19260839163::t_70612a5b0f082e 422,462,467,473-475,480,483,486,491-492,497,505,507-508,510,515-517,519-520,526-529,854-859,977-990,992-994,995-1002,1060,1064-1065,1068
+src/HUD.h
+  s_7da19260839163::t_74a1aea30e63ac 148,155-158,161-162,167-171,303-304,317-318,368,369
+src/HumanPlayer.cpp
+  s_7da19260839163::t_39f36b9a49da41 293-294,296-302,380,399-407,418-456
+src/HumanPlayer.h
+  s_7da19260839163::t_cd0b8746fe110e 10,55-58,68-79,136,144
+src/MissionFile.cpp
+  s_7da19260839163::t_358d20b41cfd43 297,299,307,309,317,319,327,329,332-333,335
+src/MissionFile.h
+  s_7da19260839163::t_769b910dbb599e 88-90,96-97,102,104-118,120-134,147,158-160,162-165
+src/MissionScript.cpp
+  s_7da19260839163::t_3dab0a07c723bf 1-345,347-363,365-447,449-455,461-477
+src/MissionScript.h
+  s_7da19260839163::t_ce2f1b567e6c13 1-70,72-82
+src/Powerup.cpp
+  s_7da19260839163::t_bb487dda8026b7 30,32,137,144-147,152-155,166
+src/SfxDefs.h
+  s_7da19260839163::t_24e59ff192ee68 111-112
+src/enums_impl.cpp
+  s_7da19260839163::t_2315eb8dd51bcf 676,678,684-695,697-709
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4a413d1a176b12b07989edaabb12e9c3684c93aa",
+  "prompts": {},
+  "sessions": {
+    "s_7da19260839163": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ecc966bd-9b1c-4a20-a8ae-08094ba31d90",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
