@@ -1,0 +1,32 @@
+src/AiTrafficDriver.h
+  s_4bd6eb5adcb6c9::t_4ec8212057fb4a 17-18,30-31,38-39,43,98,102-104
+src/Vehicle.cpp
+  s_4bd6eb5adcb6c9::t_d74db1ecb36c95 55-58,1202-1208,2336
+  s_4bd6eb5adcb6c9::t_6a0ab6ca0c8898 18
+src/AiTrafficDriver.cpp
+  s_4bd6eb5adcb6c9::t_841814343de477 11-12,45-61,246-248,263-276,279-280,426,434-435,439,441,445-464,537,544,560,570,769-787
+src/AiCharacterController.cpp
+  s_4bd6eb5adcb6c9::t_95c3c0a0dee10e 441
+src/SfxDefs.h
+  s_4bd6eb5adcb6c9::t_c8df15a076f74d 115
+src/TrafficManager.cpp
+  s_4bd6eb5adcb6c9::t_614c33f27e832a 10,14-15,153-189
+src/TrafficManager.h
+  s_4bd6eb5adcb6c9::t_a3fc6b6b3fa3ec 4,21-23,69-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2483f0d5b60cb71a2d0f3434c935cda24a6096df",
+  "prompts": {},
+  "sessions": {
+    "s_4bd6eb5adcb6c9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4290ea3-82fb-4086-bef8-74ffabdbee43",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
