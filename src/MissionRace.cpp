@@ -23,10 +23,13 @@ void MissionRace::Clear()
 {
     mCheckpoints.clear();
     std::fill(std::begin(mPassedCounts), std::end(mPassedCounts), 0);
+    std::fill(std::begin(mFinishTicks), std::end(mFinishTicks), -1);
+    mTicks = 0;
 }
 
 void MissionRace::UpdateTick()
 {
+    ++mTicks;
     for (int iplayer = 0; iplayer < GAME_MAX_PLAYERS; ++iplayer)
     {
         HumanPlayer* player = gCarnageGame.mHumanPlayers[iplayer];
@@ -54,6 +57,7 @@ void MissionRace::PassCheckpoint(HumanPlayer* player, int playerIndex)
         return;
     }
 
+    mFinishTicks[playerIndex] = mTicks;
     player->mHUD.HideArrow(eHUDArrow_Mission);
     if (isFirst)
     {
@@ -68,6 +72,23 @@ void MissionRace::PassCheckpoint(HumanPlayer* player, int playerIndex)
             currPlayer->mHUD.PushMissionMessage(gGameTexts.GetText(isWinner ? "win_race" : "lost_race"), eSpriteID_Arrow_SpeechMessage);
         }
     }
+}
+
+bool MissionRace::IsAhead(int playerIndex, int otherPlayerIndex) const
+{
+    const int passedCount = mPassedCounts[playerIndex];
+    if (passedCount != mPassedCounts[otherPlayerIndex])
+        return passedCount > mPassedCounts[otherPlayerIndex];
+
+    if (passedCount == (int) mCheckpoints.size())
+        return mFinishTicks[playerIndex] < mFinishTicks[otherPlayerIndex];
+
+    const glm::vec3 checkpoint = mCheckpoints[passedCount]->GetPosition();
+    const auto getDistance = [&checkpoint](int index)
+    {
+        return glm::distance(gCarnageGame.mHumanPlayers[index]->mCharacter->mTransform.GetPosition2(), glm::vec2(checkpoint.x, checkpoint.z));
+    };
+    return getDistance(playerIndex) < getDistance(otherPlayerIndex);
 }
 
 bool MissionRace::IsFinished() const

@@ -37,7 +37,7 @@ public:
 
     ePedestrianTeam mTeam = ePedestrianTeam_None;
     eScoreEvent mKillScoreEvent = eScoreEvent_KillPedestrian; // set for mission pedestrians
-    GameObjectID mKillerID = GAMEOBJECT_ID_NULL;
+    GameObjectID mKillerID = GAMEOBJECT_ID_NULL; // set when fire starts too
 
     // properties
     PedestrianFearFlags mFearFlags = PedestrianFearFlags_None;

@@ -244,13 +244,18 @@ protected:
         bool GetPrevMenuPage(eFrontendMenuPage& pageId) const override;
     private:
         void DrawCrimes(GuiDrawContext& context);
+        // Results of split screen game
+        void DrawRacePlaces(GuiDrawContext& context);
+        void DrawPlayerScores(GuiDrawContext& context);
     private:
         const FrontendPicture* mPicPortrait {};
         int mCrimes[eCrime_COUNT] = {};
         bool mHasCutscene = false;
         int mMissionSection = 0;
         int mHighScorePlace = -1;
-        std::string mScoreText;
+        std::vector<PlayerResultInfo> mPlayers;
+        bool mIsRace = false;
+        std::string mTitleText;
         std::string mMissionsText;
         std::string mSecretMissionsText;
         std::string mResultText;

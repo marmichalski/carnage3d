@@ -1211,6 +1211,15 @@ enum eMissionResult
     eMissionResult_COUNT
 };
 
+struct PlayerResultInfo
+{
+public:
+    std::string mName;
+    int mScore = 0;
+    int mKills = 0;
+    int mRaceTicks = -1; // negative value when player did not finish race
+};
+
 // State of game when player leaves mission
 struct MissionResultInfo
 {
@@ -1224,6 +1233,8 @@ public:
     int mPassedSecretMissions = 0;
     int mTotalSecretMissions = 0;
     int mCrimes[eCrime_COUNT] = {};
+    std::vector<PlayerResultInfo> mPlayers; // first player is the leader of race
+    bool mIsRace = false;
 };
 
 //////////////////////////////////////////////////////////////////////////

@@ -6,6 +6,7 @@
 #include "PhysicsDefs.h"
 #include "Vehicle.h"
 #include "GameObjectsManager.h"
+#include "GameObjectHelpers.h"
 #include "GameMapManager.h"
 #include "CarnageGame.h"
 #include "GameTextsManager.h"
@@ -381,6 +382,18 @@ void HumanPlayer::OnDie()
     {
         gCarnageGame.EndLevel(eMissionResult_Dead);
     }
+
+    const Pedestrian* killer = ToPedestrian(gGameObjectsManager.GetGameObjectByID(mCharacter->mKillerID));
+    HumanPlayer* killerPlayer = killer ? killer->GetHumanPlayer() : nullptr;
+    if (killerPlayer && (killerPlayer != this))
+    {
+        ++killerPlayer->mKills;
+    }
+    else
+    {
+        mKills = std::max(mKills - 1, 0);
+    }
+
     gConsole.LogMessage(eLogMessage_Info, "Player %d died (%s)", gCarnageGame.GetHumanPlayerIndex(mCharacter) + 1, cxx::enum_to_string(mCharacter->mDeathReason));
     mHUD.ShowBigFontMessage(eHUDBigFontMessage_Wasted);
 }

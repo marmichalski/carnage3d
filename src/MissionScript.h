@@ -70,6 +70,7 @@ public:
     // Show result page after some time, first result counts
     void EndLevel(eMissionResult result, int ticks = FailedLevelEndTicks);
     void UpdateFrame();
+    const MissionRace& GetRace() const { return mMissionRace; }
 
 private:
     static const int FailedLevelEndTicks = 90;

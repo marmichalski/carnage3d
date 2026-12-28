@@ -125,6 +125,7 @@ private:
     void ProcessPendingRequests();
     void ProcessRequest(const GameRequest_StartMission& request);
     void ProcessRequest(const GameRequest_QuitMission& request);
+    void AddPlayersResult(MissionResultInfo& resultInfo) const;
 
 private:
     GameplayGamestate mGameplayGamestate;

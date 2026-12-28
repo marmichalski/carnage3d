@@ -76,6 +76,7 @@ void Pedestrian::HandleSpawn()
     SetPhysics(physicsBody);
 
     mDeathReason = ePedestrianDeathReason_null;
+    mKillerID = GAMEOBJECT_ID_NULL;
     mCurrentAnimID = ePedestrianAnim_Null;
 
     PedestrianStateEvent evData { ePedestrianStateEvent_Spawn };

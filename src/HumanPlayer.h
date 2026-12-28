@@ -68,6 +68,9 @@ public:
     // Multiply points, add them to score and show them on map
     void AddScorePoints(long long points, const glm::vec3& position);
 
+    // Number of killed players, death that is not from other player takes one
+    int GetKills() const { return mKills; }
+
     int GetLives() const { return mLives; }
     void AddLife();
     // @returns false when player has no more lives
@@ -233,6 +236,7 @@ private:
 
     int mScore = 0;
     int mScoreMultiplier = 1;
+    int mKills = 0;
     int mLives = 4;
     bool mHasUnlimitedLives = false;
     bool mHasJailCard = false;

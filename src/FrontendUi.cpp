@@ -1165,7 +1165,16 @@ void FrontendUi::MenuPage_MissionResult::SetResult(FrontendUi& frontend, const M
     mMissionSection = resultInfo.mSection;
     mHighScorePlace = resultInfo.mHighScorePlace;
     std::copy(std::begin(resultInfo.mCrimes), std::end(resultInfo.mCrimes), mCrimes);
-    gGameTexts.GetTextF("sdcolon", mScoreText, gGameTexts.GetText("Score").c_str(), resultInfo.mScore);
+    mPlayers = resultInfo.mPlayers;
+    mIsRace = resultInfo.mIsRace;
+    if (mPlayers.size() > 1)
+    {
+        mTitleText = gGameTexts.GetText(mIsRace ? "race-results" : "final-scores");
+    }
+    else
+    {
+        gGameTexts.GetTextF("sdcolon", mTitleText, gGameTexts.GetText("Score").c_str(), resultInfo.mScore);
+    }
     mMissionsText = gGameTexts.GetText("missions-comp") + cxx::va(" %d / %d", resultInfo.mPassedMissions, resultInfo.mTotalMissions);
     mSecretMissionsText = gGameTexts.GetText("secrets_found") + cxx::va(" %d / %d", resultInfo.mPassedSecretMissions, resultInfo.mTotalSecretMissions);
 
@@ -1193,6 +1202,18 @@ void FrontendUi::MenuPage_MissionResult::DrawMenuPage(FrontendUi& frontend, GuiD
     DrawKeyPrompts(frontend, context);
 
     const int screenWidth = frontend.mReferenceResolution.x;
+    if (mFontMenuHead)
+    {
+        Point titleDims;
+        mFontMenuHead->MeasureString(mTitleText, titleDims);
+        mFontMenuHead->DrawString(context, mTitleText, {(screenWidth - titleDims.x) >> 1, 26});
+    }
+    if (mPlayers.size() > 1)
+    {
+        mIsRace ? DrawRacePlaces(context) : DrawPlayerScores(context);
+        return;
+    }
+
     if (mPicPortrait)
     {
         frontend.DrawFrontendPicture(mPicPortrait, context, {(screenWidth - mPicPortrait->mTextureRegion.mRectangle.w) >> 1, 110});
@@ -1207,10 +1228,6 @@ void FrontendUi::MenuPage_MissionResult::DrawMenuPage(FrontendUi& frontend, GuiD
         font->MeasureString(text, textDims);
         font->DrawString(context, text, {((screenWidth - textDims.x) >> 1) + offsetX, positionY});
     };
-    if (mFontMenuHead)
-    {
-        drawCenteredText(mFontMenuHead, mScoreText, 26);
-    }
     if (mFontMenuMiss)
     {
         drawCenteredText(mFontMenuMiss, mMissionsText, 265, -2);
@@ -1241,6 +1258,67 @@ void FrontendUi::MenuPage_MissionResult::DrawCrimes(GuiDrawContext& context)
         mFontMenuMiss->DrawString(context, gGameTexts.GetCrimeText((eCrime) icrime), linePosition);
         mFontMenuMiss->DrawString(context, std::to_string(mCrimes[icrime]), linePosition + Point{countOffset, 0});
         linePosition.y += mFontMenuMiss->GetLineHeight();
+    }
+}
+
+void FrontendUi::MenuPage_MissionResult::DrawRacePlaces(GuiDrawContext& context)
+{
+    const int ticksPerSecond = 25;
+    if (mFontMenuText == nullptr)
+        return;
+
+    for (int iplayer = 0; iplayer < (int) mPlayers.size(); ++iplayer)
+    {
+        std::string timeText = gGameTexts.GetText("did-not-finish");
+        if (mPlayers[iplayer].mRaceTicks >= 0)
+        {
+            const int seconds = mPlayers[iplayer].mRaceTicks / ticksPerSecond;
+            const int hundredths = (mPlayers[iplayer].mRaceTicks % ticksPerSecond) * 100 / ticksPerSecond;
+            timeText = cxx::va("%02d:%02d:%02d", std::min(seconds / 60, 99), seconds % 60, hundredths);
+        }
+        const int positionY = 110 + iplayer * 36;
+        mFontMenuText->DrawString(context, std::to_string(iplayer + 1), {176, positionY});
+        mFontMenuText->DrawString(context, mPlayers[iplayer].mName, {208, positionY});
+        mFontMenuText->DrawString(context, timeText, {368, positionY});
+    }
+}
+
+void FrontendUi::MenuPage_MissionResult::DrawPlayerScores(GuiDrawContext& context)
+{
+    const int columnStep = 146;
+    const int scorePositionY = 172;
+    const int killsPositionY = 196;
+    const float flashPeriod = 0.21f; // seconds
+    if (mFontMenuText == nullptr)
+        return;
+
+    int bestScore = 1; // no winner when all players have no score
+    for (const PlayerResultInfo& currPlayer: mPlayers)
+    {
+        bestScore = std::max(bestScore, currPlayer.mScore);
+    }
+
+    int positionX = (GAME_MAX_PLAYERS - (int) mPlayers.size()) * columnStep / 2;
+    mFontMenuText->DrawString(context, gGameTexts.GetText("Score"), {positionX, scorePositionY});
+    mFontMenuText->DrawString(context, gGameTexts.GetText("kills"), {positionX, killsPositionY});
+    positionX += 114; // center of first column
+
+    const auto drawCenteredText = [this, &context, &positionX](const std::string& text, int positionY)
+    {
+        Point textDims;
+        mFontMenuText->MeasureString(text, textDims);
+        mFontMenuText->DrawString(context, text, {positionX - (textDims.x >> 1), positionY});
+    };
+    const bool isFlashHidden = std::fmod(gTimeManager.mGameTime, flashPeriod) > flashPeriod * 0.5f;
+    for (const PlayerResultInfo& currPlayer: mPlayers)
+    {
+        if (!isFlashHidden || (currPlayer.mScore != bestScore))
+        {
+            drawCenteredText(currPlayer.mName, 136);
+            drawCenteredText(std::to_string(currPlayer.mScore), scorePositionY);
+            drawCenteredText(std::to_string(currPlayer.mKills), killsPositionY);
+        }
+        positionX += columnStep;
     }
 }
 

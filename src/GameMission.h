@@ -30,6 +30,7 @@ public:
     int GetTotalSecretMissionsCount() const { return GetLastObjectLine(eMissionObjectType_SecretMissionCounter).mStartValue; }
     // @param counterType: Counter of missions or secret missions
     int GetPassedMissionsCount(eMissionObjectType counterType) const;
+    const MissionRace& GetRace() const { return mMissionScript.GetRace(); }
 
 public:
     std::vector<GameMissionPlayerStart> mPlayerStarts;

@@ -1077,6 +1077,7 @@ void CarnageGame::ProcessRequest(const GameRequest_QuitMission& request)
         {
             resultInfo.mCrimes[icrime] = mHumanPlayers[0]->GetCrimesCount((eCrime) icrime);
         }
+        AddPlayersResult(resultInfo);
 
         ShutdownCurrentScenario();
         if (HasFrontendImplementation(gCvarGameVersion.mValue))
@@ -1088,13 +1089,45 @@ void CarnageGame::ProcessRequest(const GameRequest_QuitMission& request)
                 {
                     resultInfo.mHighScorePlace = mHighScores.AddScore(resultInfo.mSection, character->GetName(), resultInfo.mScore);
                 }
-                mFrontendGamestate.OnMissionFinished(resultInfo);
             }
+            mFrontendGamestate.OnMissionFinished(resultInfo);
         }
         else
         {
             gSystem.QuitRequest();
         }
+    }
+}
+
+void CarnageGame::AddPlayersResult(MissionResultInfo& resultInfo) const
+{
+    std::vector<int> playerIndices;
+    for (int iplayer = 0; iplayer < GAME_MAX_PLAYERS; ++iplayer)
+    {
+        if (mHumanPlayers[iplayer])
+        {
+            playerIndices.push_back(iplayer);
+        }
+    }
+
+    const MissionRace& race = mMission.GetRace();
+    resultInfo.mIsRace = race.HasCheckpoints();
+    if (resultInfo.mIsRace)
+    {
+        std::stable_sort(playerIndices.begin(), playerIndices.end(), [&race](int left, int right) { return race.IsAhead(left, right); });
+    }
+
+    const PlayableCharacterInfo* firstCharacter = GetCurrentPlayableCharacter();
+    for (int playerIndex: playerIndices)
+    {
+        PlayerResultInfo& playerInfo = resultInfo.mPlayers.emplace_back();
+        if (firstCharacter) // other players have the next ones
+        {
+            playerInfo.mName = mPlayableCharacters[(firstCharacter - mPlayableCharacters.data() + playerIndex) % mPlayableCharacters.size()].GetName();
+        }
+        playerInfo.mScore = mHumanPlayers[playerIndex]->GetScore();
+        playerInfo.mKills = mHumanPlayers[playerIndex]->GetKills();
+        playerInfo.mRaceTicks = race.GetFinishTicks(playerIndex);
     }
 }
 
