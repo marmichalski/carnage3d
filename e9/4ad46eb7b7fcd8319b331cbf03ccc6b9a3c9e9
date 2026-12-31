@@ -1,0 +1,23 @@
+src/Vehicle.cpp
+  s_ed8770683f902e::t_26598b9f3ab2b5 337-340
+src/FireTruckManager.h
+  s_ed8770683f902e::t_92832d3a746b77 42
+src/FireTruckManager.cpp
+  s_ed8770683f902e::t_934839995d6622 11,155,164,198-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e94ad46eb7b7fcd8319b331cbf03ccc6b9a3c9e9",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
