@@ -1,0 +1,30 @@
+src/GameDefs.h
+  h_2bcd98c360af81 991
+src/GameMission.cpp
+  h_2bcd98c360af81 47-48
+src/MissionFile.h
+  h_2bcd98c360af81 247
+src/MissionObjects.cpp
+  h_2bcd98c360af81 73-77,120-139,354
+src/MissionObjects.h
+  h_2bcd98c360af81 21-24,84
+src/MissionScript.cpp
+  h_2bcd98c360af81 75,233,798,1539-1541
+src/Vehicle.cpp
+  h_2bcd98c360af81 1989-1994
+src/Vehicle.h
+  h_2bcd98c360af81 193
+src/enums_impl.cpp
+  h_2bcd98c360af81 652
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d086861ea3fef76e2664de1941ca00381f578793",
+  "prompts": {},
+  "humans": {
+    "h_2bcd98c360af81": {
+      "author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
