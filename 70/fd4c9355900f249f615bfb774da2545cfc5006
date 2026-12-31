@@ -1,0 +1,25 @@
+src/GameDefs.h
+  s_ed8770683f902e::t_9ead214c97bac4 991
+src/HumanPlayer.cpp
+  s_ed8770683f902e::t_d7fb15a9abaa32 271,273,1060
+src/Vehicle.cpp
+  s_ed8770683f902e::t_a9e1cde9da0b7c 1989-1994
+src/Vehicle.h
+  s_ed8770683f902e::t_702f7e9978475c 193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "70fd4c9355900f249f615bfb774da2545cfc5006",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
