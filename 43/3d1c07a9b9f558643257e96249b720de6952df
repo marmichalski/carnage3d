@@ -1,0 +1,25 @@
+src/GameMission.cpp
+  s_ed8770683f902e::t_c0e100e1b378aa 6,34-48
+src/MissionObjects.cpp
+  s_ed8770683f902e::t_831b12e09c826a 126-134
+src/MissionObjects.h
+  s_ed8770683f902e::t_2e24ab6cf7dffb 24-26
+src/MissionScript.cpp
+  s_ed8770683f902e::t_41d5390787c757 218-219,1319
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "433d1c07a9b9f558643257e96249b720de6952df",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
