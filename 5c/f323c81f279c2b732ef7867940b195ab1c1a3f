@@ -1,0 +1,29 @@
+src/MissionCrane.cpp
+  s_ed8770683f902e::t_df09e87ada079d 237
+src/MissionFile.h
+  s_ed8770683f902e::t_8de08e24d6118b 184
+src/MissionScript.cpp
+  s_ed8770683f902e::t_dfefdb519d03e7 58,824-826,1512-1518
+src/Vehicle.cpp
+  s_ed8770683f902e::t_ae6d2a400a47e2 3267-3273
+src/Vehicle.h
+  s_ed8770683f902e::t_583bc89667ef2d 232-233,393
+src/enums_impl.cpp
+  s_ed8770683f902e::t_0995502268e2e1 592
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5cf323c81f279c2b732ef7867940b195ab1c1a3f",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
