@@ -1,0 +1,19 @@
+src/AiTrafficDriver.cpp
+  s_ed8770683f902e::t_48c111b5f9f37a 67,75,640-648,650,652-656,660-675,685,688,691-694,711
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "66fff12e9d8e38ee3e899ae3494a8d33628b9dba",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
