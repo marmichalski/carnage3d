@@ -1,0 +1,53 @@
+src/AmbulanceManager.cpp
+  s_ed8770683f902e::t_c7c5ee1758230c 6,85,140,290
+src/FollowCameraController.cpp
+  s_ed8770683f902e::t_93b530a3d9da43 84,136-138,168,317-321
+src/FollowCameraController.h
+  s_ed8770683f902e::t_364ce946ddabb8 17,78
+src/GameMapManager.cpp
+  s_ed8770683f902e::t_cac9f7f9858258 286-291
+src/GameMapManager.h
+  s_ed8770683f902e::t_f600cdc2e2ac20 43-44
+src/HumanPlayer.h
+  s_ed8770683f902e::t_0ddeaaf75357d2 120-121
+src/MissionHelicopter.cpp
+  s_ed8770683f902e::t_664218b743cafe 1-135
+src/MissionHelicopter.h
+  s_ed8770683f902e::t_62ea9267170266 1-47
+src/MissionScript.cpp
+  s_ed8770683f902e::t_035cb888b1a7f8 38,382,404,407,414,451-454,998-1000,1271-1274
+src/MissionScript.h
+  s_ed8770683f902e::t_787cf5cbce6567 4,160
+src/CMakeLists.txt
+  s_ed8770683f902e::t_208e1ad6488be1 62
+src/GameTextsManager.h
+  s_ed8770683f902e::t_4504b88a68cbab 18
+src/HUD.cpp
+  s_ed8770683f902e::t_c5a634376d3df5 1283-1284
+src/MissionFile.cpp
+  s_ed8770683f902e::t_8591f3973791eb 162
+src/MissionFile.h
+  s_ed8770683f902e::t_82bb6bfdc97985 199
+src/Vehicle.cpp
+  s_ed8770683f902e::t_b674c856c4aae3 321,1725-1731,2393
+src/Vehicle.h
+  s_ed8770683f902e::t_63bd9c818f1c73 27,252
+src/enums_impl.cpp
+  s_ed8770683f902e::t_4a2a143d9e4dc4 605
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "635e6a77f89d503ef8f7e9412f9ddcebd7c39e84",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
