@@ -1,0 +1,19 @@
+src/GameMission.cpp
+  s_ed8770683f902e::t_5a1bfdf9180426 47,50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4bde10621f0277afc1be20bef98daa33d34ba397",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "unknown"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
