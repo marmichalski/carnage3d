@@ -1,0 +1,23 @@
+src/MissionDoors.cpp
+  s_ed8770683f902e::t_f6c343da07d1d8 136-140
+src/MissionDoors.h
+  s_ed8770683f902e::t_a6756cec96ea42 40-41
+src/MissionScript.cpp
+  s_ed8770683f902e::t_06b93d3faa5018 423,428,469-475,548-553,817-818
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b14ef3bb5fc89cbfb89db1a6f75c3e3dc615f489",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
