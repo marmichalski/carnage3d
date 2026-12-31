@@ -1,0 +1,33 @@
+gamedata/entities/gta_objects.json
+  s_ed8770683f902e::t_a5549f91127854 275
+src/GameMission.cpp
+  s_ed8770683f902e::t_dcb184f14000dc 76
+src/MissionFile.h
+  s_ed8770683f902e::t_60d3636677e7bd 243
+src/MissionObjects.cpp
+  s_ed8770683f902e::t_2c64cc90802382 150,159,163
+src/MissionObjects.h
+  s_ed8770683f902e::t_ff5a4e1e45b499 31,35
+src/MissionScript.cpp
+  s_ed8770683f902e::t_7f6b623b96e011 34,910,1476-1478,1483-1489,1624,1628
+src/Obstacle.cpp
+  s_ed8770683f902e::t_7f74840ff57f5d 23,251-256
+src/enums_impl.cpp
+  s_ed8770683f902e::t_12fa9558a57f7d 648
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "10c54cb683da55d71fbe59dd42f1f3a11e39e563",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
