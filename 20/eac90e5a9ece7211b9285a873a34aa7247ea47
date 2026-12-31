@@ -1,0 +1,47 @@
+src/ServiceCar.cpp
+  s_ed8770683f902e::t_0d46baffeb0674 47
+  s_ed8770683f902e::t_43f03da262c177 75,77-78
+src/CarnageGame.cpp
+  s_ed8770683f902e::t_2d63ca1c72654a 17,591
+src/ServiceCar.h
+  s_ed8770683f902e::t_014b001a134026 22-23
+  s_ed8770683f902e::t_6905333ff99605 38
+src/GameplayGamestate.cpp
+  s_ed8770683f902e::t_2aed31607f764a 17,47
+src/Vehicle.cpp
+  s_ed8770683f902e::t_36c736b506446d 3,1367,1510-1528,1545-1550,1569,1611-1614,1777
+src/Carnage3D.vcxproj
+  s_ed8770683f902e::t_ab15367f738bf4 235,364
+src/HumanPlayer.cpp
+  s_ed8770683f902e::t_de8bd8392c6672 965-967
+src/Carnage3D.vcxproj.filters
+  s_ed8770683f902e::t_e459aee4552f80 347-349,706-708
+src/AmbulanceManager.cpp
+  s_ed8770683f902e::t_c737417581e582 138
+src/CMakeLists.txt
+  s_ed8770683f902e::t_20b484d0517d00 26
+src/Vehicle.h
+  s_ed8770683f902e::t_b5f31778531296 23,39,243-244
+src/FireTruckManager.h
+  s_ed8770683f902e::t_fd6f8ad9286352 1-52
+src/FireTruckManager.cpp
+  s_ed8770683f902e::t_3a7fc0859ef659 1-247
+src/Projectile.cpp
+  s_ed8770683f902e::t_12ce18ab13a696 4,242
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "20eac90e5a9ece7211b9285a873a34aa7247ea47",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "unknown"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
