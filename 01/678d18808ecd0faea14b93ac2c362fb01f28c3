@@ -1,0 +1,35 @@
+src/GameDefs.h
+  s_ed8770683f902e::t_6dd32a8b883a25 991
+src/GameMission.cpp
+  s_ed8770683f902e::t_cad5700879bd24 40-42
+src/MissionFile.h
+  s_ed8770683f902e::t_fc1cd3d65e5371 240
+src/MissionObjects.cpp
+  s_ed8770683f902e::t_223f17b8fc431f 73-77,120-139,354
+src/MissionObjects.h
+  s_ed8770683f902e::t_49b10073afa16d 21-24,83
+src/MissionScript.cpp
+  s_ed8770683f902e::t_6cf43296d26172 72,223,786,1469-1471
+src/Vehicle.cpp
+  s_ed8770683f902e::t_b043bf7c5877b1 1989-1994
+src/Vehicle.h
+  s_ed8770683f902e::t_9708c246ce633c 193
+src/enums_impl.cpp
+  s_ed8770683f902e::t_b182bab7ea0eb5 645
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "01678d18808ecd0faea14b93ac2c362fb01f28c3",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
