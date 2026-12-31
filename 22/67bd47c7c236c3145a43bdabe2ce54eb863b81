@@ -1,0 +1,23 @@
+src/MissionFile.h
+  s_ed8770683f902e::t_e39e36ed5964ee 21,30,44,61,156-157
+src/MissionScript.cpp
+  s_ed8770683f902e::t_d3bc2fbe2ff27d 1115-1116
+src/enums_impl.cpp
+  s_ed8770683f902e::t_4d3188e25da228 568-569
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2267bd47c7c236c3145a43bdabe2ce54eb863b81",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
