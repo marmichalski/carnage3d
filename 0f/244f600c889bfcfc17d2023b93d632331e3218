@@ -1,0 +1,34 @@
+src/Obstacle.cpp
+  s_ed8770683f902e::t_3c576e2bfe9894 23-24,187,195-198,219,222-225,251-256,262-267,501-506
+src/Obstacle.h
+  s_ed8770683f902e::t_51bb6c1e770ecc 36
+  s_ed8770683f902e::t_4751ed0dcdee6c 22
+src/MissionScript.cpp
+  s_ed8770683f902e::t_2a596790b828fc 35,911,1485-1494
+  s_ed8770683f902e::t_c70f33565eaec5 2016-2019
+src/enums_impl.cpp
+  s_ed8770683f902e::t_0e0c2cb7e89a83 648
+gamedata/entities/gta_objects.json
+  s_ed8770683f902e::t_f67416e7873864 276
+  s_ed8770683f902e::t_cd7c0458d9076e 275
+src/MissionFile.h
+  s_ed8770683f902e::t_0e89583a0c89fc 243
+src/Vehicle.cpp
+  s_ed8770683f902e::t_65459c11f28cb5 2863-2869
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0f244f600c889bfcfc17d2023b93d632331e3218",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
