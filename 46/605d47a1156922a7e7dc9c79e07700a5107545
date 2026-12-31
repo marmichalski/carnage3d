@@ -1,0 +1,35 @@
+src/AiCharacterController.cpp
+  s_ed8770683f902e::t_73426425d3b3a7 1326,1329
+src/AiCharacterController.h
+  s_ed8770683f902e::t_d1dcd4e50f85bb 75-76
+src/AiTrafficDriver.cpp
+  s_ed8770683f902e::t_de092d33a261ef 532,536,651-652,767,769-770,773-788,804
+src/AiTrafficDriver.h
+  s_ed8770683f902e::t_b204c289697207 21-22,48-50,146-147,149
+src/MissionFile.h
+  s_ed8770683f902e::t_3d216a1391051a 86-93
+src/MissionObjects.cpp
+  s_ed8770683f902e::t_f7560f3b245287 288,293,297,302,334
+src/MissionObjects.h
+  s_ed8770683f902e::t_7211ccef104a59 44-45
+src/MissionScript.cpp
+  s_ed8770683f902e::t_2dc36a9badb39e 33,458-465,1447,1455,2134-2145
+src/MissionScript.h
+  s_ed8770683f902e::t_4b406627fe429e 114-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "46605d47a1156922a7e7dc9c79e07700a5107545",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
