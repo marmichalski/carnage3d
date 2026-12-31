@@ -1,0 +1,26 @@
+src/AiTrafficDriver.h
+  s_ed8770683f902e::t_48fe864d6cf5a6 46-47
+  s_ed8770683f902e::t_8f11584ecf385d 136
+src/AiTrafficDriver.cpp
+  s_ed8770683f902e::t_7920bf9473b52d 71,347,771-793,826-830,865,1342-1344
+src/Vehicle.h
+  s_ed8770683f902e::t_6b91c6aa7c2e4c 187-189
+src/Vehicle.cpp
+  s_ed8770683f902e::t_0f763c06964840 1923-1932
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a192c54e7f45f6e8c8f9e5956d3e9d542546ed70",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
