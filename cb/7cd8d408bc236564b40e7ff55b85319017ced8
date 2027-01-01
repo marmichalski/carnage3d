@@ -1,0 +1,33 @@
+src/AiTrafficDriver.cpp
+  s_ed8770683f902e::t_b5c45495d4e429 756,864,1002
+src/GameParams.h
+  s_ed8770683f902e::t_a44c839de3c1ed 84
+src/HumanPlayer.cpp
+  s_ed8770683f902e::t_a2fc4b24c05b5b 265,794-796,805-806
+src/PoliceManager.cpp
+  s_ed8770683f902e::t_424f76c51666bf 241,479,496
+src/ServiceCar.cpp
+  s_ed8770683f902e::t_04a1712bc614fb 49,56
+src/SfxDefs.h
+  s_ed8770683f902e::t_2875733bdde838 101-102
+src/Vehicle.cpp
+  s_ed8770683f902e::t_22ac2af6b17d0a 68,620,622-623,625-628,630,632-637,641-646,780,1691,1693-1705,2382,2394,2678,2684,2687,2689-2692,2697-2702,2735-2736,2742,2744,2754
+src/Vehicle.h
+  s_ed8770683f902e::t_ec077a6f7e46ea 117-121,251-253,411-412
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cb7cd8d408bc236564b40e7ff55b85319017ced8",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
