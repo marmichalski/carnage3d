@@ -1,0 +1,27 @@
+src/GameParams.h
+  s_ed8770683f902e::t_c2907fe1b44b43 81
+src/PhysicsManager.cpp
+  s_ed8770683f902e::t_d67764a5159dd0 464-475,538,1050,1068,1085,1094
+src/Vehicle.cpp
+  s_ed8770683f902e::t_329f8b9097ae40 28,65,405-406,1214-1224,1231-1252,1254-1322,1324-1328,1330-1332,1334-1343,1345-1346,1349-1356,3053-3064
+src/Vehicle.h
+  s_ed8770683f902e::t_73cd634a29dd52 323-337,423-426
+src/PhysicsManager.h
+  s_ed8770683f902e::t_0597263218fac3 71,74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2dc0ea81a1ba9a8661ba96b2c5f1790d8d10eda6",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
