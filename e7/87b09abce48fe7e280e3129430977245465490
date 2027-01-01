@@ -1,0 +1,29 @@
+src/MissionObjects.h
+  s_ed8770683f902e::t_13b181880605ca 56-57
+src/Vehicle.h
+  s_ed8770683f902e::t_8112f8e0a222b3 410-412
+  s_ed8770683f902e::t_bd9e5c3f2908c4 409
+src/MissionObjects.cpp
+  s_ed8770683f902e::t_065dc73e9f9714 22,353-400
+src/Vehicle.cpp
+  s_ed8770683f902e::t_18efc0bb5811e2 1027
+  s_ed8770683f902e::t_f49e5f71720666 829,836,857,969,988,1017,1030,1116,2037,2043,2103,2111
+src/MissionScript.cpp
+  s_ed8770683f902e::t_841745bd177604 387,1595,1601-1604
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e787b09abce48fe7e280e3129430977245465490",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "unknown"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
