@@ -1,0 +1,37 @@
+src/Font.cpp
+  s_ed8770683f902e::t_66f0ef33367013 55
+gamedata/entities/frontend.json
+  s_ed8770683f902e::t_0173ea0742b78b 66-195
+src/FrontendUi.cpp
+  s_ed8770683f902e::t_2bfd30980db55f 1056-1158,1164,1184-1187,1225-1236,1260,1316
+src/FrontendUi.h
+  s_ed8770683f902e::t_ae9334822eddf2 212-234,239,242,247,316
+src/AudioManager.cpp
+  s_ed8770683f902e::t_5e3b0e2ebe98e7 37,641-685,688-692
+src/FrontendDefs.h
+  s_ed8770683f902e::t_57f966281540c0 27,51,63-82
+src/AudioSource.h
+  s_ed8770683f902e::t_696088c1ccb90d 73-74
+src/AudioManager.h
+  s_ed8770683f902e::t_3cb9895437a7ad 57-62,124-125
+src/MainMenuGamestate.cpp
+  s_ed8770683f902e::t_0f3448d79a8e55 215-247
+src/AudioSource.cpp
+  s_ed8770683f902e::t_5111217712c65b 298-308
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "75da2553f3761eda7e505a91d4a1721011b1b6be",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "unknown"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
