@@ -1,0 +1,29 @@
+src/CarnageGame.cpp
+  s_ed8770683f902e::t_517cb93e93d0a6 1076-1079
+src/FrontendUi.cpp
+  s_ed8770683f902e::t_56635d022399d0 1167,1203,1227-1248
+src/FrontendUi.h
+  s_ed8770683f902e::t_30992409a46729 245-246,249
+src/GameDefs.h
+  s_ed8770683f902e::t_9520a35dbbfde9 1224
+src/HumanPlayer.cpp
+  s_ed8770683f902e::t_e6e6ca90c9fbce 408
+src/HumanPlayer.h
+  s_ed8770683f902e::t_2098c0ac554a8d 53,221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "827d77a5eb3b532847642807a9b270fd9fccf01a",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
