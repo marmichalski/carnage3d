@@ -1,0 +1,37 @@
+src/Font.cpp
+  s_ed8770683f902e::t_66f0ef33367013 55
+gamedata/entities/frontend.json
+  s_ed8770683f902e::t_0173ea0742b78b 66-195,66-78,66-74,66-70,73-74,80-94,84-90,84-86,89-90,96-99,101-104,106-120,110-116,110-112,115-116,122-125,127-141,131-137,131-133,136-137,143-146,148-162,152-158,152-154,157-158,164-178,168-174,168-170,173-174,180-183,185-188,190-195,194-195
+src/FrontendUi.cpp
+  s_ed8770683f902e::t_2bfd30980db55f 1056-1158,1056-1125,1056,1058-1099,1101-1121,1123-1125,1128,1130-1158,1130-1133,1138-1158,1164,1185-1188,1249-1260,1284,1340
+src/FrontendUi.h
+  s_ed8770683f902e::t_ae9334822eddf2 212-234,239,242,250,319
+src/AudioManager.cpp
+  s_ed8770683f902e::t_5e3b0e2ebe98e7 37,641-685,688-692
+src/FrontendDefs.h
+  s_ed8770683f902e::t_57f966281540c0 27,51,63-82,63-68,70-82,70-78,80-82
+src/AudioSource.h
+  s_ed8770683f902e::t_696088c1ccb90d 73-74
+src/AudioManager.h
+  s_ed8770683f902e::t_3cb9895437a7ad 57-62,124-125
+src/MainMenuGamestate.cpp
+  s_ed8770683f902e::t_0f3448d79a8e55 215-247,215-236,215-223,230-236,244-247,245-247
+src/AudioSource.cpp
+  s_ed8770683f902e::t_5111217712c65b 298-308
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6e2584342f911dff2675bc3465f239e4a0d5b263",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "unknown"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
