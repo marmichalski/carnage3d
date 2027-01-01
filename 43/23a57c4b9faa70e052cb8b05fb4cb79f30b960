@@ -1,0 +1,40 @@
+src/AiCharacterController.cpp
+  s_ed8770683f902e::t_7be2aad5d7b920 1342-1346
+src/AiCharacterController.h
+  s_ed8770683f902e::t_e0feb9d5542543 79
+src/AiTrafficDriver.h
+  s_ed8770683f902e::t_1fc96f553f8975 18-19
+src/GameMission.cpp
+  s_ed8770683f902e::t_6fd1cafd641207 57-64
+src/MissionFile.h
+  s_ed8770683f902e::t_5523ecec87d452 241
+src/MissionScript.cpp
+  s_ed8770683f902e::t_ab1086640e369f 254-256,934,1593-1594,1596-1600,1605-1608
+  s_ed8770683f902e::t_841745bd177604 387,1595,1601-1604
+src/enums_impl.cpp
+  s_ed8770683f902e::t_6f0ac805fd347c 646
+src/MissionObjects.cpp
+  s_ed8770683f902e::t_065dc73e9f9714 22,353-400
+src/MissionObjects.h
+  s_ed8770683f902e::t_13b181880605ca 56-57
+src/Vehicle.cpp
+  s_ed8770683f902e::t_18efc0bb5811e2 1027
+src/Vehicle.h
+  s_ed8770683f902e::t_8112f8e0a222b3 410-412
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4323a57c4b9faa70e052cb8b05fb4cb79f30b960",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "unknown"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
