@@ -1,0 +1,25 @@
+src/AudioManager.cpp
+  s_ed8770683f902e::t_51f6f31102e80e 55-59,396,398-401,404-417
+src/AudioManager.h
+  s_ed8770683f902e::t_498782f2ec888f 120
+src/AudioSource.cpp
+  s_ed8770683f902e::t_bbee44adbd254b 45,47,110,138,330
+src/AudioSource.h
+  s_ed8770683f902e::t_b1f363cc2919e0 93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6ab91ed94416c7695fecbb701ed1150a802a24bd",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
