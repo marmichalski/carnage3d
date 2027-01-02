@@ -21,12 +21,9 @@ static const int ChaseSpeeds[GAME_MAX_WANTED_LEVEL] = {30, 35, 38, 38}; // same
 static const int GetOutDistance = 3; // blocks
 static const int GetOutStoppedDistance = 5; // blocks, both cars stand
 static const int GetOutOnFootDistance = 7; // blocks, target is on foot
-static const int GetOutInTrafficDistance = 10; // blocks
-static const float GetOutInTrafficTime = 2.0f; // seconds, car stands for this time
 static const int GetOutSpeed = 4; // pixels per tick, officer gets out when both cars are slower
 static const int ShootWantedLevel = 3; // officers shoot at target on foot
 static const int GoBackDistance = 6; // blocks, officer goes back to car when target drives further away
-static const int GoBackOnFootDistance = 10; // blocks, same for target on foot
 static const int MaxUnits = 100;
 static const int RoadblockWantedLevel = 3;
 static const int RoadblockMachineGunLevel = 4;
@@ -229,11 +226,6 @@ void PoliceManager::Chase(PoliceUnit& unit, Pedestrian* target, int wantedLevel)
     unit.mIsChasing = true;
     unit.mTarget = target;
     unit.mWantedLevel = wantedLevel;
-
-    if (isNewChase || (unit.mCar->GetSpeedPixels() > 0))
-    {
-        unit.mLastMoveTime = gTimeManager.mGameTime;
-    }
 
     AiCharacterController* controller = AiManager::GetAiController(unit.mOfficer);
     if (unit.mOfficer->IsCarDriver())
@@ -545,8 +537,6 @@ bool PoliceManager::IsTargetInReach(const PoliceUnit& unit)
     if ((unit.mCar->GetSpeedPixels() >= GetOutSpeed) || (targetCar && (targetCar->GetSpeedPixels() >= GetOutSpeed)))
         return false;
 
-    // other cars can stop unit on its way
-    const bool isBlocked = (gTimeManager.mGameTime - unit.mLastMoveTime) > GetOutInTrafficTime;
     int getOutDistance = GetOutOnFootDistance;
     if (targetCar)
     {
@@ -554,16 +544,13 @@ bool PoliceManager::IsTargetInReach(const PoliceUnit& unit)
         const bool isSameLayer = GameMapManager::GetLayerAtPosition(unit.mCar->mTransform.mPosition) == GameMapManager::GetLayerAtPosition(targetCar->mTransform.mPosition);
         getOutDistance = (isStopped && isSameLayer) ? GetOutStoppedDistance : GetOutDistance;
     }
-    return GetTargetDistance(unit) < (isBlocked ? GetOutInTrafficDistance : getOutDistance);
+    return GetTargetDistance(unit) < getOutDistance;
 }
 
 bool PoliceManager::IsTargetGone(const PoliceUnit& unit)
 {
-    const int distance = GetTargetDistance(unit);
-    if (const Vehicle* targetCar = unit.mTarget->mCurrentCar)
-        return (targetCar->GetSpeedPixels() >= GetOutSpeed) && (distance > GoBackDistance);
-
-    return distance > GoBackOnFootDistance;
+    const Vehicle* targetCar = unit.mTarget->mCurrentCar;
+    return targetCar && (targetCar->GetSpeedPixels() >= GetOutSpeed) && (GetTargetDistance(unit) > GoBackDistance);
 }
 
 void PoliceManager::PlayVoice(Pedestrian* officer, SfxSampleIndex voiceIndex)

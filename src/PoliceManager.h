@@ -34,7 +34,6 @@ private:
         PedestrianHandle mTarget; // chased player character
         int mWantedLevel = 0; // of target
         bool mIsChasing = false; // unit is selected in current frame
-        float mLastMoveTime = 0.0f; // of car
         eOfficerTask mTask = eOfficerTask_None; // of officer on foot
         int mRoadblock = -1; // guarded by unit
         GameObjectHandle mBarrier;
