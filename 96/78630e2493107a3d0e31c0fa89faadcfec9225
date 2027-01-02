@@ -1,0 +1,27 @@
+gamedata/entities/frontend.json
+  s_ed8770683f902e::t_789346f628cf49 196-241
+src/FrontendDefs.h
+  s_ed8770683f902e::t_7b88bc88281138 52,84
+src/FrontendUi.cpp
+  s_ed8770683f902e::t_225300e8c8cfdc 342-343,1267-1310
+src/FrontendUi.h
+  s_ed8770683f902e::t_ba31dfb1c91b35 261,265-269
+src/MainMenuGamestate.cpp
+  s_ed8770683f902e::t_0cff05d1f7f42c 248-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9678630e2493107a3d0e31c0fa89faadcfec9225",
+  "prompts": {},
+  "sessions": {
+    "s_ed8770683f902e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2f4c922f-5fdb-4a56-a107-04de6e5e5955",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Michalski <evulmastah@gmail.com>"
+    }
+  }
+}
