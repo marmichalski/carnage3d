@@ -19,7 +19,7 @@ public:
     const glm::ivec3* GetRouteTarget() const { return mHasRoute ? &mRouteTarget : nullptr; }
 
     // Driver chases target and does not obey traffic lights
-    // @param maxSpeed: Pixels per tick, optional, driver with this limit finds route to far target and stops near slow target
+    // @param maxSpeed: Pixels per tick, optional, driver with this limit pursues target: it finds route to far target and stops near it
     void SetHuntTarget(Pedestrian* target, int maxSpeed = 0);
     // Driver chases target or drives on route with speed limit, end of route does not end the order
     bool HasOrder() const;
@@ -59,8 +59,16 @@ private:
     bool FindRouteStart(Vehicle* car, glm::ivec3& startBlock) const;
     void SteerTo(const glm::ivec2& direction);
     void HuntTarget(Vehicle* car);
-    void UpdateHuntSpeed(Vehicle* car, int targetDistance);
-    int GetPursuitSpeed(int targetDistance) const;
+    void UpdateHuntSpeed(Vehicle* car);
+    // driver has speed limit and stops near target
+    bool IsPursuit() const { return mHuntMaxSpeed > 0; }
+    // pursuing car turns and stops next to target
+    // @returns false when car must drive on
+    bool UpdatePursuitStop(Vehicle* car, int targetDistance);
+    // @returns offset to place where pursuing car stops in pixels: target or point ahead of near target car
+    glm::ivec2 GetPursuitPoint(Vehicle* car, int targetDistance) const;
+    // @returns steer angle of turn before stop, 0 when pursuing car did not reach target
+    int GetPursuitStopSteer(Vehicle* car, const glm::ivec2& toPoint, int targetDistance) const;
     // police car changes to second siren near obstacle, free road does not change it back
     void UpdateSirenHorn(Vehicle* car);
     // car that players do not see jumps out of queue or changes places with car ahead
@@ -147,7 +155,8 @@ private:
     std::vector<RouteStep> mRouteSteps; // next step is last
     PedestrianHandle mHuntTarget;
     bool mIsTurning = false; // on way to route step or target
-    int mHuntMaxSpeed = 0; // pixels per tick, 0 when driver does not stop near target
+    int mStopCompass = 0; // direction of pursuing car at start of its stop, 0 when it does not stop
+    int mHuntMaxSpeed = 0; // pixels per tick, 0 when driver does not pursue target
     int mHuntExplosionTicks = 0; // time since car that explodes reached its target
     GameTicksCounter mTicks;
     GameTicksCounter mHornTicksCounter;

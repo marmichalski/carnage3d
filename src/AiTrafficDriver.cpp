@@ -70,11 +70,16 @@ static const int HuntSpeedBonus = 11; // pixels per tick, car is this much faste
 static const int HuntModelCarAcceleration = 3; // pixels per tick
 static const int HuntModelCarSpeedLoss = 20; // pixels per tick, difference from max speed of model car
 static const int HuntExplosionTicks = 30;
-static const int PursuitRouteDistance = 15; // blocks, police car finds route to farther target
-static const int PursuitNearDistance = 5; // blocks, police car drives slower when target is nearer
-static const int PursuitStopSpeed = 4; // pixels per tick, police car stops near slower target
+static const int PursuitRouteDistance = 15; // blocks, pursuing car finds route to farther target
+static const int PursuitNearDistance = 5; // blocks, pursuing car can stop when target is nearer
+static const int PursuitStopDistance = 4; // blocks, standing pursuing car drives again when its stop point is farther
+static const int PursuitOncomingDistance = 8; // blocks, pursuing car turns away when target car comes to it
+static const int PursuitOncomingMinSpeed = 9; // pixels per tick, slower pursuing car does not turn away
+static const int PursuitStopLead = 3; // blocks, pursuing car stops this far ahead of target car
+static const int PursuitSlowTargetLead = 1; // blocks, same for slow target car
+static const int PursuitSlowTargetSpeed = 6; // pixels per tick
+static const int PursuitStopTurnSpeed = 13; // pixels per tick, in turn before stop
 static const int PursuitBrakeStep = 2; // pixels per tick
-static const int PursuitSpeedBonus = 10; // pixels per tick, police car is this much faster than car of target
 static const int SirenHornBlocks = 2; // police car plays second siren when obstacle is this near
 static const int SirenMinLookAhead = 5; // blocks
 static const int SirenMaxLookAhead = 10; // blocks
@@ -351,6 +356,7 @@ void AiTrafficDriver::Start(Vehicle* car)
     mHuntTarget.reset();
     mHuntMaxSpeed = 0;
     mIsTurning = false;
+    mStopCompass = 0;
     mHuntExplosionTicks = 0;
 }
 
@@ -532,6 +538,10 @@ void AiTrafficDriver::FollowRoute(Vehicle* car)
 
         mCompass = step.mCompass;
         SteerTo(toBlock);
+        if (GetCompass(mHeading) != mCompass)
+        {
+            mTurnStartCompass = GetCompass(mHeading);
+        }
         if (Convert::FixedToPixels(std::max(std::abs(toBlock.x), std::abs(toBlock.y))) > RouteLostDistance)
         {
             mRouteSteps.clear();
@@ -557,7 +567,7 @@ void AiTrafficDriver::SteerTo(const glm::ivec2& direction)
     if (!mIsTurning || (mHuntTarget && wasTurning))
         return;
 
-    const bool isMissionHunter = mHuntTarget && (mHuntMaxSpeed == 0);
+    const bool isMissionHunter = mHuntTarget && !IsPursuit();
     if (!isMissionHunter)
     {
         mSpeed = std::min(mSpeed, TrafficTurnSpeed);
@@ -586,20 +596,23 @@ void AiTrafficDriver::HuntTarget(Vehicle* car)
         car->SetCurrentDamage(car->GetMaxDamage());
     }
 
-    UpdateHuntSpeed(car, targetDistance);
-    if (mHuntMaxSpeed > 0)
+    if (IsPursuit() && UpdatePursuitStop(car, targetDistance))
+        return;
+
+    UpdateHuntSpeed(car);
+    if (IsPursuit())
     {
         UpdateSirenHorn(car);
     }
 
-    if (targetDistance < HuntNearDistance)
+    if (!IsPursuit() && (targetDistance < HuntNearDistance))
     {
         mRouteSteps.clear();
         SteerTo(targetPosition - mPosition);
         return;
     }
 
-    if ((mHuntMaxSpeed > 0) && (targetDistance >= PursuitRouteDistance))
+    if (IsPursuit() && (targetDistance >= PursuitRouteDistance))
     {
         // search of route is slow, so route to farther target stays longer
         const glm::ivec2 targetOffset = glm::abs(targetBlock - glm::ivec2(mRouteTarget));
@@ -662,7 +675,7 @@ AiTrafficDriver::RouteStep AiTrafficDriver::GetHuntStep(const RouteStep& prevSte
     return {nextBlock, nextCompass};
 }
 
-void AiTrafficDriver::UpdateHuntSpeed(Vehicle* car, int targetDistance)
+void AiTrafficDriver::UpdateHuntSpeed(Vehicle* car)
 {
     if (IsAlmostWrecked(car))
     {
@@ -671,23 +684,22 @@ void AiTrafficDriver::UpdateHuntSpeed(Vehicle* car, int targetDistance)
     }
 
     const Vehicle* targetCar = mHuntTarget->mCurrentCar;
-    if (mHuntMaxSpeed > 0)
+    if (IsPursuit())
     {
-        const int maxSpeed = GetPursuitSpeed(targetDistance);
-        if (mSpeed > maxSpeed)
+        if (mSpeed > mHuntMaxSpeed)
         {
-            mSpeed = std::max(mSpeed - PursuitBrakeStep, maxSpeed);
+            mSpeed = std::max(mSpeed - PursuitBrakeStep, mHuntMaxSpeed);
         }
         else if (!car->IsInAir())
         {
             const bool isSeen = gCarnageGame.IsWithinPlayerView(car->mTransform.GetPosition2(), true);
             if (isSeen || mIsTurning)
             {
-                SpeedUp(car, car->mCarInfo->mAcceleration, maxSpeed);
+                SpeedUp(car, car->mCarInfo->mAcceleration, mHuntMaxSpeed);
             }
             else
             {
-                mSpeed = maxSpeed;
+                mSpeed = mHuntMaxSpeed;
             }
         }
     }
@@ -726,8 +738,12 @@ void AiTrafficDriver::UpdateHuntSpeed(Vehicle* car, int targetDistance)
     const int aheadDistance = std::min(GetLengthPixels(car) / 2 + mSpeed, PIXELS_PER_MAP_UNIT);
     if (Vehicle* aheadCar = ToVehicle(FindObstacleAhead(car, aheadDistance, CollisionGroup_Car)))
     {
+        // pursuing car does not brake for car of target
+        if (IsPursuit() && (aheadCar == targetCar))
+            return;
+
         const int aheadSpeed = aheadCar->GetSpeedPixels();
-        if (mHuntMaxSpeed > 0)
+        if (IsPursuit())
         {
             mSpeed = std::min(mSpeed, aheadSpeed);
             PassQueue(car, aheadCar);
@@ -739,20 +755,87 @@ void AiTrafficDriver::UpdateHuntSpeed(Vehicle* car, int targetDistance)
     }
 }
 
-int AiTrafficDriver::GetPursuitSpeed(int targetDistance) const
+bool AiTrafficDriver::UpdatePursuitStop(Vehicle* car, int targetDistance)
 {
-    if (targetDistance >= PursuitNearDistance)
-        return mHuntMaxSpeed;
+    const bool isSameLayer = GameMapManager::GetLayerAtPosition(car->mTransform.mPosition) == GameMapManager::GetLayerAtPosition(mHuntTarget->mTransform.mPosition);
+    const glm::ivec2 toPoint = GetPursuitPoint(car, targetDistance);
+    const bool isNearPoint = std::max(std::abs(toPoint.x), std::abs(toPoint.y)) < PursuitStopDistance * PIXELS_PER_MAP_UNIT;
+    if (!isSameLayer || ((mSpeed == 0) && !isNearPoint))
+    {
+        mStopCompass = 0;
+    }
+
+    if (mStopCompass == 0)
+    {
+        const int steer = isSameLayer ? GetPursuitStopSteer(car, toPoint, targetDistance) : 0;
+        if (steer == 0)
+            return false;
+
+        // old start of turn stays, so turn that goes back to that direction does not end there
+        mStopCompass = GetCompass(mHeading);
+        mSteer = steer;
+        mRouteSteps.clear();
+        // only fast car turns near target on foot
+        if (!mHuntTarget->mCurrentCar && (mSpeed < PursuitStopTurnSpeed))
+        {
+            mSpeed = 0;
+        }
+    }
+    else if (mSteer == 0)
+    {
+        mSpeed = 0;
+    }
+
+    mSpeed = std::min(mSpeed, PursuitStopTurnSpeed);
+    if ((mSpeed > 0) && ((mSpeed <= TrafficTurnSpeed) || (mCompass == mStopCompass)))
+    {
+        --mSpeed;
+    }
+    return true;
+}
+
+glm::ivec2 AiTrafficDriver::GetPursuitPoint(Vehicle* car, int targetDistance) const
+{
+    const glm::ivec2 toTarget = Convert::MetersToPixels(mHuntTarget->mTransform.GetPosition2() - car->mTransform.GetPosition2());
+    const Vehicle* targetCar = mHuntTarget->mCurrentCar;
+    if (!targetCar || (targetDistance >= PursuitNearDistance))
+        return toTarget;
+
+    const int lead = (targetCar->GetSpeedPixels() < PursuitSlowTargetSpeed) ? PursuitSlowTargetLead : PursuitStopLead;
+    return toTarget + GetCompassVector(GetCompass(Convert::OrientationToFix16(targetCar->mTransform.mOrientation))) * lead * PIXELS_PER_MAP_UNIT;
+}
+
+int AiTrafficDriver::GetPursuitStopSteer(Vehicle* car, const glm::ivec2& toPoint, int targetDistance) const
+{
+    const int compass = GetCompass(mHeading);
+    const glm::ivec2 front = GetCompassVector(compass);
+    const glm::ivec2 right = GetCompassVector(GetRightCompass(compass));
+    const int ahead = toPoint.x * front.x + toPoint.y * front.y;
+    const int side = toPoint.x * right.x + toPoint.y * right.y;
 
     const Vehicle* targetCar = mHuntTarget->mCurrentCar;
-    if (targetCar == nullptr)
-        return 0;
+    const bool isOpposite = targetCar && (GetCompass(Convert::OrientationToFix16(targetCar->mTransform.mOrientation)) == GetOppositeCompass(compass));
+    const bool isOncoming = isOpposite && (targetCar->GetSpeedPixels() > 0) && (mSpeed >= PursuitOncomingMinSpeed) &&
+        (std::abs(ahead) < PursuitOncomingDistance * PIXELS_PER_MAP_UNIT) && (std::abs(side) < PursuitStopDistance * PIXELS_PER_MAP_UNIT);
+    if (!isOncoming)
+    {
+        // car stops when next block is further from point
+        const glm::ivec2 distance = glm::abs(toPoint);
+        const glm::ivec2 nextDistance = glm::abs(toPoint - front * PIXELS_PER_MAP_UNIT);
+        const bool isPassed = std::max(nextDistance.x, nextDistance.y) > std::max(distance.x, distance.y);
+        if ((targetDistance >= PursuitNearDistance) || (targetCar && !isPassed))
+            return 0;
+    }
 
-    const int targetSpeed = targetCar->GetSpeedPixels();
-    if ((targetDistance < HuntNearDistance) && (targetSpeed < PursuitStopSpeed))
-        return 0;
-
-    return std::min(mHuntMaxSpeed, targetSpeed + PursuitSpeedBonus);
+    // car turns to point, but away from car that faces it
+    bool isRight = (side > 0) != isOpposite;
+    // only one side needs road
+    const bool isRoadSide = isRight == ((compass == RoadDirection_South) || (compass == RoadDirection_West));
+    if (isRoadSide && (GetRoadDirections(GetSideBlock(car, isRight)) == 0))
+    {
+        isRight = !isRight;
+    }
+    return isRight ? -TrafficTurnStep : TrafficTurnStep;
 }
 
 void AiTrafficDriver::UpdateSirenHorn(Vehicle* car)
@@ -901,11 +984,17 @@ void AiTrafficDriver::UpdateFrame(Vehicle* car)
 {
     UpdateHorn();
 
-    // hit slows down mission car, but does not push it off its path
-    if (car->IsOutOfControl() && car->mIsMissionCar && HasOrder())
+    // hit slows down mission car, but does not push it off its path, same for pursuing car that did not stop
+    const bool isMovingPursuer = IsPursuit() && (mSpeed > 0);
+    if ((car->IsOutOfControl() || car->mHitCar) && (isMovingPursuer || (car->mIsMissionCar && HasOrder())))
     {
+        // pursuing car that is hit by other car keeps its speed
+        if (car->IsOutOfControl() && (!isMovingPursuer || car->mHitCar || car->mMapContact))
+        {
+            mSpeed = car->mMapContact ? 0 : mSpeed / 2;
+        }
         car->mIsOutOfControl = false;
-        mSpeed = car->mMapContact ? 0 : mSpeed / 2;
+        // path does not go on while car waits for hit car
         mPosition = Convert::MetersToFixed(car->mTransform.GetPosition2());
         mPrevPosition = mPosition;
     }
